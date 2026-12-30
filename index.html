@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>Paper finder · Awesome Personalized Intelligence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fafaf7;color:#142c36;font:16px/1.5 system-ui,sans-serif}main{width:min(1100px,92%);margin:auto}
+header{padding:38px 0 23px}small,.theme{font-weight:700;color:#11665b;letter-spacing:.03em}small{text-transform:uppercase;letter-spacing:.15em}
+h1{letter-spacing:-.035em;font:600 clamp(29px,5vw,50px)/1.06 Georgia,serif;margin:10px 0}
+p{margin:3px 0;font-size:14px;color:#45606c}header p{font-size:16px}
+form{background:#113847;color:#fff;border-radius:15px;padding:17px 20px;display:grid;gap:12px;grid-template-columns:minmax(0,1.25fr) .72fr minmax(0,1.16fr) .5fr .9fr;align-items:end}
+label{font-size:13px;font-weight:600;min-width:0}input,select,button{font:400 15px system-ui;color:#123442;min-width:0}
+label>*{display:block;width:100%;padding:0 10px;height:43px;margin-top:6px;border:1px solid transparent;border-radius:7px;background:white}
+:focus-visible{outline:3px solid #e48321;outline-offset:3px}
+details{margin-top:10px;font-size:14px}summary{color:#115d55;cursor:pointer;font-weight:600}nav{display:flex;align-items:center;gap:15px;margin:16px 1px}button{cursor:pointer;color:#115d55;font-weight:600;background:transparent;border:1px solid #b1ccc3;border-radius:9px;padding:7px 14px}
+button:hover{background:#e0efe7}output{flex:1;font-weight:600}#sort{padding:8px;border-radius:8px;border:1px solid #a9c9c3;background:white}
+article{display:grid;grid-template-columns:148px minmax(0,1fr);gap:16px;padding:21px 4px;border-top:1px solid #c8d5d5}
+.stamp b{display:block;font:700 26px/1.1 Georgia;color:#1b4954}.stamp span{display:block;margin-top:6px;color:#56727a;font-size:12px}
+.theme{font-size:13px}h2{font-size:19px;line-height:1.3;letter-spacing:-.01em;margin:4px 0 8px}a{color:#163c59;text-decoration:none}
+a:hover{text-decoration:underline}h2 a:after{content:" ↗";font-size:.8em;color:#a0481b}.by{color:#354e59;overflow-wrap:anywhere}footer{padding:25px 0}footer a{text-decoration:underline}
+[hidden]{display:none!important}.jump:not(:focus){position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}.jump:focus{display:inline-block;margin:8px}h2,#selected{overflow-wrap:anywhere}#empty{padding:22px;border-left:5px solid #b5662c;background:#fff1dd}
+@media(max-width:850px){form{grid-template-columns:1fr 1fr}article{grid-template-columns:112px minmax(0,1fr)}}
+@media(max-width:560px){form{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:10px;padding:14px}label{grid-column:1/-1}
+article{display:block}.stamp{display:flex;gap:12px;align-items:center;margin-bottom:7px}.stamp b{font-size:20px}.stamp span{margin-top:0}
+nav{gap:8px;flex-wrap:wrap}output{font-size:14px;flex-basis:100%}header{padding:24px 0 14px}input,select{font-size:16px}h2{font-size:18px}button{margin-left:auto}}
+</style></head><body><main id="top">
+<header><small>Reading collection &nbsp; / &nbsp; 1961–2026</small><h1>Awesome Personalized Intelligence</h1>
+<p>Explore 237 papers across 16 topics. Search works offline. Open a title online to visit its source. Year sorting uses the edition listed here, with ties ordered by title.</p></header>
+<form id="filters" role="search">
+<label>Search<input id="query" type="search" placeholder="Title, method, author or venue" autocomplete="off"></label>
+<label>Search in<select id="scope"><option value="all">All fields</option><option value="title">Title only</option><option value="author">One author</option><option value="method">Method ID</option></select></label>
+<label>Topic<select id="topic"><option value="">All topics</option><option>Early user models and intelligent assistants</option><option>Learning from sparse preferences</option><option>Multiple interests and metric learning</option><option>Sequences and personalized search</option><option>Elicitation and interactive recommendation</option><option>Generative retrieval and list construction</option><option>Personalized language generation</option><option>Retrieving and adapting personal context</option><option>Visual and multimodal personalization</option><option>Preference learning and alignment</option><option>Personalized memory</option><option>Personalized agents and tool use</option><option>Initiative and delegation</option><option>Outcomes and evaluation</option><option>Related surveys</option><option>Ranking foundations</option></select></label>
+<label>Record year<select id="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option><option>2019</option><option>2018</option><option>2017</option><option>2016</option><option>2013</option><option>2012</option><option>2011</option><option>2010</option><option>2009</option><option>2008</option><option>2007</option><option>2006</option><option>2005</option><option>2004</option><option>2003</option><option>2002</option><option>2001</option><option>1999</option><option>1998</option><option>1996</option><option>1995</option><option>1994</option><option>1993</option><option>1992</option><option>1988</option><option>1979</option><option>1961</option></select></label>
+<label>Record type<select id="state"><option value="">All records</option><option>Proceedings or journal</option><option>Preprint</option><option>Accepted · preprint link</option><option>Poster record</option></select></label>
+</form>
+<a class="jump" id="jump" href="#list">Jump to first matching paper</a>
+<p id="selected" hidden></p>
+<details><summary>Which records are included?</summary><p>Proceedings or journal (211) · Preprint (24) · Poster record (1) · Accepted · preprint link (1)</p><p>Accepted links to a preprint with a separate acceptance record. A poster link leads to the conference listing. A record type describes the source available here.</p></details>
+<details><summary>Indexed method names</summary><p>Choose Method ID for an exact match. Punctuation and spaces are optional. Use All fields for other names.</p><p>APOLLO · BERT4Rec · BPR · CFRAG · CIPHER · CoAuthor · DIN · DPCML · EAR · GroupLens · I-AM-G · LaMP · LightGCN · LongMemEval · Mem2ActBench · MIND · NextGen · NLSI · P5 · PersonaAgent · Pigeon · SAGE · SASRec · SORT-Gen · TAILOR · TAP-PER · TIGER</p></details>
+<nav><output id="total" aria-live="polite">237 papers</output>
+<select id="sort" aria-label="Sort by"><option value="desc">Year, latest first</option><option value="asc">Year, earliest first</option><option value="name">Title A–Z</option></select>
+<button type="button" id="clear">Reset filters</button></nav>
+<noscript>All papers are listed below. Enable JavaScript to filter the list.</noscript>
+<p id="empty" hidden>No matching papers. Try a shorter name or reset the filters.</p>
+<section id="list" aria-label="Papers"><article data-topic="Related surveys" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://doi.org/10.1145/3802586" target="_blank" rel="noopener noreferrer">A Survey of Personalization: From RAG to Agent</a></h2>
+<p class="by">Xiaopeng Li · Pengyue Jia · Derong Xu · Yi Wen · Yingyi Zhang · Wenlin Zhang · Wanyu Wang · Yichao Wang · Zhaocheng Du · Xiangyang Li · Yong Liu · Huifeng Guo · Ruiming Tang · Xiangyu Zhao</p><p>ACM Transactions on Information Systems 44(4), 2026, pp. 1–39</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://arxiv.org/abs/2610.27548v2" target="_blank" rel="noopener noreferrer">Act on Your Behalf, Beyond Your Authorization: Benchmarking LLM Agent Authorization Alignment</a></h2>
+<p class="by">Zhang, Zhiping · Li, Franklin Mingzhe · Huang, Zihao · Li, Tianshi</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://arxiv.org/abs/2603.04902" target="_blank" rel="noopener noreferrer">AgentSCOPE: Evaluating Contextual Privacy Across Agentic Workflows</a></h2>
+<p class="by">Ngong, Ivoline C. · Murugesan, Keerthiram · Kadhe, Swanand · Weisz, Justin D. · Dhurandhar, Amit · Ramamurthy, Karthikeyan Natesan</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.315/" target="_blank" rel="noopener noreferrer">APeB: Benchmarking Personalization Ability of Large Language Model Agents</a></h2>
+<p class="by">Yang, Garry · Chen, Zizhe · Chen, Xinru · Chen, Yongqiang · Wang, Jianxiang · Zou, Deyu · Ding, Linyi · Wu, Jialiang · He, Yunzhong · Gong, Yu · Cheng, James · Tou, Huaixiao</p><p>Findings of EMNLP, 2026, pp. 6647–6678</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://aclanthology.org/2026.emnlp-main.1505/" target="_blank" rel="noopener noreferrer">Ask Now, Use Later: Benchmarking the Proactivity Gap in Long-Lived LLM Agents</a></h2>
+<p class="by">Wu, Bin · Zou, Guanyun · Wang, Bingbing · Zhao, Huan · Shi, Chuan</p><p>EMNLP, 2026, pp. 34367–34403</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://arxiv.org/abs/2612.40465" target="_blank" rel="noopener noreferrer">Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory</a></h2>
+<p class="by">Chen, Haotian</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://aclanthology.org/2026.emnlp-main.1040/" target="_blank" rel="noopener noreferrer">BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs</a></h2>
+<p class="by">Yoon, Sangyeon · Hong, Hyesoo · Jeung, Wonje · Kim, Yongil · Seo, Wooseok · Yeen, Heuiyeen · No, Albert · Kim, Sunkyoung</p><p>EMNLP, 2026, pp. 23894–23908</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://proceedings.mlr.press/v306/kim26at.html" target="_blank" rel="noopener noreferrer">BESPOKE: Benchmark for Search-Augmented Large Language Model Personalization via Diagnostic Feedback</a></h2>
+<p class="by">Hyunseo Kim · Sangam Lee · Kwangwook Seo · Dongha Lee</p><p>ICML, 2026, pp. 58385–58413</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://arxiv.org/abs/2606.27669" target="_blank" rel="noopener noreferrer">Beyond Finding Facts: DISCOBench for Evaluating Clarification in Deep Search</a></h2>
+<p class="by">Tao, Yiling · Deng, Shihan · Tao, Meiling · Wei, Pengzhi · Hu, Zhichao · Zhu, Zhihao</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="TAP-PER">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.2100/" target="_blank" rel="noopener noreferrer">Beyond Retrieval: Learning Compact User Representations for Scalable LLM Personalization</a></h2>
+<p class="by">Cao, Heng · Zhang, Fan · Yao, Jian · Zheng, Yujie · Zhao, Changlin · Hao, Lu · Wei, Yuxuan · Ni, Wangze · Fu, Huaiyu · Sun, Yuqian · Mo, Xuyan</p><p>Findings of EMNLP, 2026, pp. 44707–44726</p></div></article>
+<article data-topic="Personalized language generation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2026.acl-long.2030/" target="_blank" rel="noopener noreferrer">Can You Make It Sound Like You? Post-Editing LLM-Generated Text for Personal Style</a></h2>
+<p class="by">Baumler, Connor · Bao, Calvin · Nghiem, Huy · Yang, Xinchen · Carpuat, Marine · Daume III, Hal</p><p>ACL, 2026, pp. 43867–43895</p></div></article>
+<article data-topic="Ranking foundations" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://doi.org/10.1109/TPAMI.2025.3637063" target="_blank" rel="noopener noreferrer">Closing the Approximation Gap of Partial AUC Optimization: A Tale of Two Formulations</a></h2>
+<p class="by">Yangbangyan Jiang · Qianqian Xu · Huiyang Shao · Zhiyong Yang · Shilong Bao · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 48(3), 2026, pp. 3482–3498</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.acl-long.940/" target="_blank" rel="noopener noreferrer">ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation</a></h2>
+<p class="by">Gibson Nkhata · Uttamasha Anjally Oyshi · Quan Mai · Susan Gauch</p><p>ACL, 2026, pp. 20523–20539</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://arxiv.org/abs/2604.04918" target="_blank" rel="noopener noreferrer">Comparing Human Oversight Strategies for Computer-Use Agents</a></h2>
+<p class="by">Chen, Chaoran · Zhang, Zhiping · Chen, Zeya · Xu, Eryue · Yang, Yinuo · Khalilov, Ibrahim · Gebreegziabher, Simret A · Ye, Yanfang · Xiao, Ziang · Yao, Yaxing · Li, Tianshi · Li, Toby Jia-Jun</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.247/" target="_blank" rel="noopener noreferrer">COPE: Continual Personalization of LLMs under Sparse User Feedback via User Embeddings and Self-Evaluation</a></h2>
+<p class="by">Ruike Cao · Fugen Yao · Liang Dong · Jian Xu · Guanjun Jiang · Li Xiao</p><p>Findings of EMNLP, 2026, pp. 5196–5215</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://arxiv.org/abs/2606.22877" target="_blank" rel="noopener noreferrer">DynamicMem: A Long-Horizon Memory Benchmark in Real-World Settings</a></h2>
+<p class="by">Xie, Wenya · Zhou, Shengming · Li, Zelin · Parsa, Pouya · Zhou, Shuang · Ding, Xinheng · Arvind, Chinmay · Wang, Guanchu · Braverman, Vladimir · Payani, Ali · Zheng, Yantao · Liu, Zirui</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Personalized language generation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2026.emnlp-main.168/" target="_blank" rel="noopener noreferrer">Evaluating Style-Personalized Text Generation: Challenges and Directions</a></h2>
+<p class="by">Jangra, Anubhav · Sarrafzadeh, Bahareh · Cucerzan, Silviu · de Wynter, Adrian · Jauhar, Sujay Kumar</p><p>EMNLP, 2026, pp. 3854–3878</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2026.emnlp-main.679/" target="_blank" rel="noopener noreferrer">Evaluating the Hidden Costs of Personalization in Large Language Models</a></h2>
+<p class="by">Wang, Yumeng · Wu, Yuchen · Qian, Cheng · Fan, Zhiyuan · Ha, Hyeonjeong · Wu, Shujin · Liu, Jiayu · Ji, Heng · Wang, Ge</p><p>EMNLP, 2026, pp. 15641–15665</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.572/" target="_blank" rel="noopener noreferrer">EVALUESTEER: Measuring Reward Model Steerability Towards Values and Preferences</a></h2>
+<p class="by">Ghate, Kshitish · Liu, Andy · Jain, Devansh · Sorensen, Taylor · Kasirzadeh, Atoosa · Caliskan, Aylin · Diab, Mona T. · Sap, Maarten</p><p>Findings of EMNLP, 2026, pp. 12072–12099</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.acl-long.2125/" target="_blank" rel="noopener noreferrer">EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning</a></h2>
+<p class="by">Hu, Chuanrui · Gao, Xingze · Zhou, Zuyi · Xu, Dannong · Bai, Yi · Li, Xintong · Zhang, Hui · Li, Tong · Zhang, Chong · Bing, Lidong · Deng, Yafeng</p><p>ACL, 2026, pp. 45836–45853</p></div></article>
+<article data-topic="Related surveys" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://arxiv.org/abs/2604.20065" target="_blank" rel="noopener noreferrer">From Hidden Profiles to Governable Personalization: Recommender Systems in the Age of LLM Agents</a></h2>
+<p class="by">Liu, Jiahao · Han, Mingzhe · Liu, Guanming · Wang, Weihang · Li, Dongsheng · Gu, Hansu · Zhang, Peng · Lu, Tun · Gu, Ning</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.findings-acl.1478/" target="_blank" rel="noopener noreferrer">From Personal to Collective: On the Role of Local and Global Knowledge in LLM Personalization</a></h2>
+<p class="by">Zehong Wang · Junlin Wu · Zhaoxuan Tan · Bolian Li · Xianrui Zhong · Zheli Liu · Qingkai Zeng</p><p>Findings of ACL, 2026, pp. 29555–29569</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.emnlp-main.438/" target="_blank" rel="noopener noreferrer">From Profiles to Steering Vectors: Global Sparse Priors and Local Semantic Calibration for Personalized Text Generation</a></h2>
+<p class="by">Chen, Liuji · Zhang, Zeyu · Zhang, Xinyuan · Nie, Shuai · Liu, Qiang · Wu, Shu · Wang, Liang</p><p>EMNLP, 2026, pp. 10062–10082</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.findings-acl.1337/" target="_blank" rel="noopener noreferrer">From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents</a></h2>
+<p class="by">Uddin, Md Nayem · Shubham, Kumar · Blanco, Eduardo · Baral, Chitta · Wang, Gengyu</p><p>Findings of ACL, 2026, pp. 26814–26841</p></div></article>
+<article data-topic="Related surveys" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://doi.org/10.3390/info17030222" target="_blank" rel="noopener noreferrer">From Recommendations to Delegation: A Systematic Review Mapping Agentic AI in E-Commerce and Its Consumer Effects</a></h2>
+<p class="by">Stefanos Balaskas</p><p>Information 17(3), 2026, article 222</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2026.eacl-long.348/" target="_blank" rel="noopener noreferrer">GRAVITY: A Framework for Personalized Text Generation via Profile-Grounded Synthetic Preferences</a></h2>
+<p class="by">Dey, Priyanka · Rosa, Daniele · Zheng, Wenqing · Barcklow, Daniel · Zhao, Jieyu · Ferrara, Emilio</p><p>EACL, 2026, pp. 7416–7436</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.aacl-long.95/" target="_blank" rel="noopener noreferrer">Grounding What Users Care About: Multi-Aspect Personalized Modeling from Implicit Preferences</a></h2>
+<p class="by">Jiin Park · Misuk Kim</p><p>IJCNLP-AACL, 2026, pp. 2063–2089</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.1038/" target="_blank" rel="noopener noreferrer">HyperTrace: Hypothesis-Based Preference Tracing for Online LLM Personalization</a></h2>
+<p class="by">Shen, Jianzhi · Mao, Keyu · Shao, Minghao · Jin, Chuanyang · Wang, Yusong · Lin, Ailiang · Funakoshi, Kotaro · Okumura, Manabu · Shafique, Muhammad</p><p>Findings of EMNLP, 2026, pp. 21936–21951</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Poster record" data-alias="">
+<div class="stamp"><b>2026</b><span>Poster record</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://neurips.cc/virtual/2026/loc/atlanta/poster/138895" target="_blank" rel="noopener noreferrer">JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</a></h2>
+<p class="by">Weizhi Zhang · Wei-Chieh Huang · Yueqing Liang · Liwei Jiang · Zhengxiang Wang · Liangwei Yang · Zechen Li · Yuchen Wu · Haozhen Zhang · Yu Wang · Yuanchen Bei · Yue Zhou · Siqi Zhu · Henry P Zou · Jiahong Liu · Xinni Zhang · Paul Martin · Joseph Marvin Imperial · Yuyang Luo · Xiongxiao Xu · Baixiang Huang · Shanglin Wu · Lucas Resck · Yibo Wang · Yuqing Liu · Langzhou He · Chengze Li · Yuxin Tian · Kening Zheng · Enze Ma · Boi Huynh · Zheng Hui · Rui Yang · Tao Feng · Jie Yang · Shanghao Li · Haoran Wang · Wooseong Yang · Hanrong Zhang · Huanhuan Ma · Daye Yoon · Yaozu Wu · Shikan Lian · Xiaoqian Ruan · Fangxin Wang · Hyeonjeong Park · Hins Hu · Wenzhe Fan · Chen Wang · Yifan Gu · Dongyuan Li · Song Wang · Aylin Caliskan · Jindong Wang · Xiao Luo · Yankai Chen · Kai Shu · Steve Liu · Philip S Yu</p><p>NeurIPS poster, 2026</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05b72653ec5b473732129829ae04195-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">LightMem: Lightweight and Efficient Memory-Augmented Generation</a></h2>
+<p class="by">Jizhan Fang · Xinle Deng · Haoming Xu · Ziyan Jiang · Yuqi Tang · Ziwen Xu · Shumin Deng · Yunzhi Yao · Mengru Wang · Shuofei Qiao · Huajun Chen · Ningyu Zhang</p><p>ICLR, 2026</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2026.findings-acl.1211/" target="_blank" rel="noopener noreferrer">Me-Agent: A Personalized Mobile Agent with Two-Level User Habit Learning for Enhanced Interaction</a></h2>
+<p class="by">Wang, Shuoxin · Liu, Chang · Loo, Gowen · Zheng, Lifan · Wei, Kaiwen · Yan, Huanqian · Zeng, Xinyi · Zhang, Jingyuan · Tian, Yu</p><p>Findings of ACL, 2026, pp. 24206–24222</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="Mem2ActBench">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2026.acl-long.370/" target="_blank" rel="noopener noreferrer">Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents</a></h2>
+<p class="by">Shen, Yiting · Li, Kun · Zhou, Wei · Hu, Songlin</p><p>ACL, 2026, pp. 8173–8190</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.1804/" target="_blank" rel="noopener noreferrer">MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization</a></h2>
+<p class="by">Zhang, Weizhi · Wei, Xiaokai · Huang, Wei-Chieh · Hui, Zheng · Wang, Chen · Gong, Michelle · Yu, Philip S.</p><p>Findings of EMNLP, 2026, pp. 38554–38575</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.acl-long.2040/" target="_blank" rel="noopener noreferrer">MTA:A Merge-then-Adapt Framework for Personalized Large Language Models</a></h2>
+<p class="by">Li, Xiaopeng · Zheng, Yuanjin · Wang, Wanyu · Zhang, Wenlin · Jia, Pengyue · Zhang, Yingyi · He, Haiying · Ma, Mengyang · Wang, Yiqi · Wang, Maolin · Wei, Xuetao · Zhao, Xiangyu</p><p>ACL, 2026, pp. 44078–44091</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2026" data-state="Proceedings or journal" data-alias="NextGen">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://doi.org/10.1145/3773078.3831881" target="_blank" rel="noopener noreferrer">NextGen: A Multi-Objective Generative Re-ranking Framework for Taobao Recommendation</a></h2>
+<p class="by">Longxiang Xiong · Chaoqun Hou · Zihao Zhu · Cheng Guo · Tong Liu · Bo Zheng</p><p>RecSys, 2026, pp. 1352–1360</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.emnlp-main.1168/" target="_blank" rel="noopener noreferrer">OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents</a></h2>
+<p class="by">Hu, Yulin · Long, Zimo · Guo, Jiahe · Sui, Xingyu · Fu, Xing · Zhao, Weixiang · Zhao, Yanyan · Qin, Bing</p><p>EMNLP, 2026, pp. 26770–26827</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.acl-long.1467/" target="_blank" rel="noopener noreferrer">Optimizing User Profiles via Contextual Bandits for Retrieval-Augmented LLM Personalization</a></h2>
+<p class="by">Du, Linfeng · Yuan, Ye · Zhao, Zichen · Lyu, Fuyuan · Penaloza, Emiliano · Chen, Xiuying · Sun, Zipeng · Kang, Jikun · Charlin, Laurent · Liu, Xue · Wu, Haolun</p><p>ACL, 2026, pp. 31803–31817</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/73bda9a20f6f9f6074ce822e76f126bb-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling</a></h2>
+<p class="by">Zhang, Pinyi · Lin, Ting-En · Wu, Yuchuan · Chen, Jingyang · Wang, Zongqi · Yang, Hua · Zhao, Bing · Huang, Fei · Li, Yongbin · Zhang, Kai</p><p>ICLR, 2026, pp. 70974–71002</p></div></article>
+<article data-topic="Ranking foundations" data-year="2026" data-state="Accepted · preprint link" data-alias="">
+<div class="stamp"><b>2026</b><span>Accepted · preprint link</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://arxiv.org/abs/2610.21743" target="_blank" rel="noopener noreferrer">Pairwise AUC Optimization Needs Corrective Power: A Unified View</a></h2>
+<p class="by">Jia Chen · Zhiyong Yang · Shilong Bao · Qianqian Xu · Qingming Huang</p><p>NeurIPS, accepted, 2026</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.findings-acl.1035/" target="_blank" rel="noopener noreferrer">PerDucer: Keyphrase-Driven Personalization Inducer for Summarization from User Histories</a></h2>
+<p class="by">Chatterjee, Parthiv · Batha, Asish Joel · Dasgupta, Sourish · Chakraborty, Tanmoy</p><p>Findings of ACL, 2026, pp. 20651–20677</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://proceedings.mlr.press/v306/pulipaka26a.html" target="_blank" rel="noopener noreferrer">PersistBench: When Should Long-Term Memories Be Forgotten by LLMs?</a></h2>
+<p class="by">Pulipaka, Sidharth · Chen, Oliver · Sharma, Manas · Bajwa, Taaha Saleem · Raina, Vyas · Sheth, Ivaxi</p><p>ICML, 2026, pp. 100051–100126</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="PersonaAgent">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2026.findings-acl.1315/" target="_blank" rel="noopener noreferrer">PersonaAgent: Bridging Memory and Action for Personalized LLM Agents</a></h2>
+<p class="by">Zhang, Weizhi · Zhang, Xinyang · Zhang, Chenwei · Yang, Liangwei · Shang, Jingbo · Wei, Zhepei · Zou, Henry Peng · Huang, Zijie · Wang, Zhengyang · Gao, Yifan · Pan, Xiaoman · Xiong, Lian · Liu, Jingguo · Yu, Philip S. · Li, Xian</p><p>Findings of ACL, 2026, pp. 26421–26439</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2026.acl-long.1669/" target="_blank" rel="noopener noreferrer">PersonalAlign: Hierarchical Implicit Intent Alignment for Personalized GUI Agent with Long-Term User-Centric Records</a></h2>
+<p class="by">Yibo Lyu · Gongwei Chen · Rui Shao · Weili Guan · Liqiang Nie</p><p>ACL, 2026, pp. 36074–36089</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2026.emnlp-main.1600/" target="_blank" rel="noopener noreferrer">Personalized Alignment of Language Models with Human Value Profiles</a></h2>
+<p class="by">Poole, Rashon · Jahanbakhsh, Farnaz</p><p>EMNLP, 2026, pp. 36378–36403</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2026.findings-acl.31/" target="_blank" rel="noopener noreferrer">Personalized Benchmarking: Evaluating LLMs by Individual Preferences</a></h2>
+<p class="by">Garbacea, Cristina · Wang, Heran · Tan, Chenhao</p><p>Findings of ACL, 2026, pp. 639–675</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://doi.org/10.1145/3773078.3831794" target="_blank" rel="noopener noreferrer">Personalized Recommendation Tool Learning via Autonomous Language Agents</a></h2>
+<p class="by">Yang, Mingdai · Liu, Zhiwei · Zhang, Weizhi · Wang, Yibo · Peng, Hao · Yu, Philip</p><p>RecSys, 2026, pp. 722–727</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://arxiv.org/abs/2608.21381" target="_blank" rel="noopener noreferrer">PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation, and Agentic Tasks</a></h2>
+<p class="by">Jiang, Bowen · Yuan, Yuan · Hao, Zhuoqun · Liu, Yuchen · Shen, Maohao · Chen, Sihao · Wornell, Gregory · Callison-Burch, Chris · Ungar, Lyle · Roth, Dan · Fostiropoulos, Iordanis · Guo, Qi · Fan, Xiangjun · Taylor, Camillo J. · Yu, Hanchao</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/af31604708f3e44b4de9fdfa6dcaa9d1-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">PreferThinker: Reasoning-based Personalized Image Preference Assessment</a></h2>
+<p class="by">Xu, Shengqi · Zhou, Xinpeng · Zhang, Yabo · Liu, Ming · Liang, Tao · Zhang, Tianyu · Bai, Yalong · Wu, Zuxuan · Zuo, Wangmeng</p><p>ICLR, 2026, pp. 107510–107539</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://arxiv.org/html/2606.06614v1" target="_blank" rel="noopener noreferrer">Re-Centering Humans in LLM Personalization</a></h2>
+<p class="by">Zhang, Lechen · Liu, Jiarui · August, Tal</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.emnlp-main.185/" target="_blank" rel="noopener noreferrer">Response-Aware User Memory Selection for LLM Personalization</a></h2>
+<p class="by">Fisher, Jillian · Neville, Jennifer · Park, Chan Young</p><p>EMNLP, 2026, pp. 4215–4267</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2026" data-state="Proceedings or journal" data-alias="SAGE">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://doi.org/10.1145/3773078.3831745" target="_blank" rel="noopener noreferrer">SAGE: Sequence-level Adaptive Gradient Evolution for Generative Recommendation</a></h2>
+<p class="by">Yu Xie · Xingkai Ren · Qi Ying · Di Jia · Yao Hu</p><p>RecSys, 2026, pp. 477–485</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.emnlp-main.427/" target="_blank" rel="noopener noreferrer">T-Mem: Memory That Anticipates, Not Archives</a></h2>
+<p class="by">Guo, Weidong · Wang, Dakai · Wang, Zixuan · Liu, Hui · Xu, Yu</p><p>EMNLP, 2026, pp. 9775–9793</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://arxiv.org/abs/2609.20077" target="_blank" rel="noopener noreferrer">Tailored to you: longitudinal effects of personalising language models</a></h2>
+<p class="by">Akbulut, Canfer · Breuch, Justine · Manzini, Arianna · Ibrahim, Lujain · Franklin, Matija · Patel, Roma · Gabriel, Iason · Lum, Kristian · Weidinger, Laura</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2026.emnlp-main.695/" target="_blank" rel="noopener noreferrer">Text as a Universal Interface for Transferable Personalization</a></h2>
+<p class="by">Liu, Yuting · Guan, Jian · Li, Jia-Nan · Wu, Wei · Yang, Jiang-Ming · Zhao, Jianzhe · Guo, Guibing</p><p>EMNLP, 2026, pp. 15977–16018</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.123/" target="_blank" rel="noopener noreferrer">The Reward Model Selection Crisis in Personalized Alignment</a></h2>
+<p class="by">Rezk, Fady · Pan, Yuangang · Foo, Chuan-Sheng · Xu, Xun · Chen, Nancy F. · Gouk, Henry · Hospedales, Timothy</p><p>Findings of EMNLP, 2026, pp. 2510–2528</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://arxiv.org/abs/2611.37536" target="_blank" rel="noopener noreferrer">The Value of Personalization in Large Language Model Responses</a></h2>
+<p class="by">Fradkin, Andrey · Si, Yan · Zervas, Georgios</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1016/j.ijindorg.2026.103304" target="_blank" rel="noopener noreferrer">The Value of Personalized Recommendations: Evidence from Netflix</a></h2>
+<p class="by">Kevin Zielnicki · Guy Aridor · Aurelien Bibaut · Allen Tran · Winston Chou · Nathan Kallus</p><p>International Journal of Industrial Organization 108, 2026, article 103304</p></div></article>
+<article data-topic="Related surveys" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://arxiv.org/abs/2602.22680v2" target="_blank" rel="noopener noreferrer">Toward Personalized LLM-Powered Agents: Foundations, Evaluation, and Future Directions</a></h2>
+<p class="by">Xu, Yue · Chen, Qian · Ma, Zizhan · Liu, Dongrui · Wang, Wenxuan · Wang, Xiting · Xiong, Li · Wang, Wenjie</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.2378/" target="_blank" rel="noopener noreferrer">Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions</a></h2>
+<p class="by">Qianyun Guo · Yibo Li · Yue Liu · Bryan Hooi</p><p>Findings of EMNLP, 2026, pp. 51070–51105</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="APOLLO">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2026.findings-acl.1676/" target="_blank" rel="noopener noreferrer">Towards Preference Following in Tool Calling Language Agents</a></h2>
+<p class="by">Chen, Zhi-Yuan · Lu, Siyu · Xie, Qianlong · Wang, Xingxing · Lin, Yankai</p><p>Findings of ACL, 2026, pp. 33565–33581</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2026.emnlp-main.772/" target="_blank" rel="noopener noreferrer">UserBench: An Interactive Gym Environment for User-Centric Agents</a></h2>
+<p class="by">Qian, Cheng · Liu, Zuxin · Prabhakar, Akshara · Liu, Zhiwei · Zhang, Jianguo · Chen, Haolin · Ji, Heng · Yao, Weiran · Heinecke, Shelby · Savarese, Silvio · Xiong, Caiming · Wang, Huan</p><p>EMNLP, 2026, pp. 17936–17966</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://aclanthology.org/2026.findings-emnlp.1676/" target="_blank" rel="noopener noreferrer">VIBE-Bench: Evaluating Personalized Large Language Models When Profiles Don&#x27;t Mean Preferences</a></h2>
+<p class="by">Jiang, Yiwen · Deng, Yang · Fong, Stephanie · Wang, Zimu · Shen, Yaling · Feng, Wei · Yang, Hongxi · Zhao, Xiangyu · Xu, Zhongxing · Mehta, Deval · Cheng, Xuelian · Ge, Zongyuan</p><p>Findings of EMNLP, 2026, pp. 35771–35797</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://arxiv.org/abs/2611.09730" target="_blank" rel="noopener noreferrer">What to Delegate, What to Preserve: Human Preferences for Agentic AI Across Everyday Life and Work</a></h2>
+<p class="by">Wheeler, Sarah · Rammouz, Veronica · Qian, Yaoyao · Liu, Zexuan · Wei, Mengyi · Rios, Anthony · He, Tianzhi · Zhou, Kyrie</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://aclanthology.org/2026.findings-acl.845/" target="_blank" rel="noopener noreferrer">When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification</a></h2>
+<p class="by">Zhao, Jiale · Fang, Ke · Cheng, Lu</p><p>Findings of ACL, 2026, pp. 17120–17140</p></div></article>
+<article data-topic="Personalized memory" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://arxiv.org/abs/2608.13921" target="_blank" rel="noopener noreferrer">When Personal Memory Has No Single Answer: Evaluating LLM Agents under Irreducible Conflict</a></h2>
+<p class="by">Yang, Lu · Xu, Shusheng · Li, Zhuoran · Yang, Tongkai · Huang, Longbo</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://arxiv.org/abs/2611.01072" target="_blank" rel="noopener noreferrer">Where Beam Search Loses Top-Ranked Items: First-Step Coverage in Generative Recommendation</a></h2>
+<p class="by">Heng Yao · Hanwei Zhu</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2026</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://doi.org/10.1145/3773078.3831785" target="_blank" rel="noopener noreferrer">Who Are We Recommending To? Recommender Systems in the Agentic Web</a></h2>
+<p class="by">Himan Abdollahpouri · Kyle Kretschman · Sai Srivatsa Ravindranath · Jacqueline Doremus · Mounia Lalmas</p><p>RecSys, 2026, pp. 856–860</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2026" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2026</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://arxiv.org/abs/2610.30485" target="_blank" rel="noopener noreferrer">Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences</a></h2>
+<p class="by">Li, Jialin · Chen, Zhenhao · Luo, Hanjun · Salam, Hanan</p><p>arXiv preprint, 2026</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2025" data-state="Proceedings or journal" data-alias="SORT-Gen">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://doi.org/10.1145/3726302.3731935" target="_blank" rel="noopener noreferrer">A Generative Re-ranking Model for List-level Multi-objective Optimization at Taobao</a></h2>
+<p class="by">Yue Meng · Cheng Guo · Yi Cao · Tong Liu · Bo Zheng</p><p>SIGIR, 2025, pp. 4213–4218</p></div></article>
+<article data-topic="Personalized language generation" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2025.emnlp-main.585/" target="_blank" rel="noopener noreferrer">A Good Plan is Hard to Find: Aligning Models with Preferences is Misaligned with What Helps Users</a></h2>
+<p class="by">Balepur, Nishant · Shu, Matthew · Sung, Yoo Yeon · Goldfarb-Tarrant, Seraphina · Feng, Shi · Yang, Fumeng · Rudinger, Rachel · Boyd-Graber, Jordan</p><p>EMNLP, 2025, pp. 11568–11595</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://proceedings.mlr.press/v258/liu25d.html" target="_blank" rel="noopener noreferrer">A Shared Low-Rank Adaptation Approach to Personalized RLHF</a></h2>
+<p class="by">Renpu Liu · Peng Wang · Donghao Li · Cong Shen · Jing Yang</p><p>AISTATS, 2025, pp. 1405–1413</p></div></article>
+<article data-topic="Related surveys" data-year="2025" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2025</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://arxiv.org/abs/2504.16420" target="_blank" rel="noopener noreferrer">A Survey of Foundation Model-Powered Recommender Systems: From Feature-Based, Generative to Agentic Paradigms</a></h2>
+<p class="by">Huang, Chengkai · Huang, Hongtao · Yu, Tong · Xie, Kaige · Wu, Junda · Zhang, Shuai · Mcauley, Julian · Jannach, Dietmar · Yao, Lina</p><p>arXiv preprint, 2025</p></div></article>
+<article data-topic="Related surveys" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://aclanthology.org/2025.findings-acl.277/" target="_blank" rel="noopener noreferrer">A Survey on Personalized Alignment — The Missing Piece for Large Language Models in Real-World Applications</a></h2>
+<p class="by">Guan, Jian · Wu, Junfei · Li, Jia-Nan · Cheng, Chuanqi · Wu, Wei</p><p>Findings of ACL, 2025, pp. 5313–5333</p></div></article>
+<article data-topic="Personalized memory" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://doi.org/10.52202/085713-0593" target="_blank" rel="noopener noreferrer">A-Mem: Agentic Memory for LLM Agents</a></h2>
+<p class="by">Xu, Wujiang · Liang, Zujie · Mei, Kai · Gao, Hang · Tan, Juntao · Zhang, Yongfeng</p><p>NeurIPS, 2025, pp. 20004–20031</p></div></article>
+<article data-topic="Ranking foundations" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://doi.org/10.1109/TPAMI.2025.3545639" target="_blank" rel="noopener noreferrer">AUCPro: AUC-Oriented Provable Robustness Learning</a></h2>
+<p class="by">Shilong Bao · Qianqian Xu · Zhiyong Yang · Yuan He · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 47(6), 2025, pp. 4579–4596</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/3726302.3729913" target="_blank" rel="noopener noreferrer">Bridging Personalization and Control in Scientific Personalized Search</a></h2>
+<p class="by">Sheshera Mysore · Garima Dhanania · Kishor Patil · Surya Kallumadi · Andrew McCallum · Hamed Zamani</p><p>SIGIR, 2025, pp. 2309–2319</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/761bc7f095f927e5a5de31ed4154bb45-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Capturing Individual Human Preferences with Reward Features</a></h2>
+<p class="by">Barreto, Andre · Dumoulin, Vincent · Mao, Yiran · Rowland, Mark · Perez-Nieves, Nicolas · Shahriari, Bobak · Dauphin, Yann · Precup, Doina · Larochelle, Hugo</p><p>NeurIPS, 2025, pp. 82119–82154</p></div></article>
+<article data-topic="Personalized language generation" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2025.findings-emnlp.532/" target="_blank" rel="noopener noreferrer">Catch Me If You Can? Not Yet: LLMs Still Struggle to Imitate the Implicit Writing Styles of Everyday Authors</a></h2>
+<p class="by">Wang, Zhengxiang · Tripto, Nafis Irtiza · Park, Solha · Li, Zhenzhen · Zhou, Jiawei</p><p>Findings of EMNLP, 2025, pp. 10040–10055</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2025.emnlp-main.650/" target="_blank" rel="noopener noreferrer">CoPL: Collaborative Preference Learning for Personalizing LLMs</a></h2>
+<p class="by">Choi, Youngbin · Cho, Seunghyuk · Lee, Minjong · Park, MoonJeong · Ko, Yesong · Ok, Jungseul · Kim, Dongwoo</p><p>EMNLP, 2025, pp. 12875–12893</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/28a46044775d97a4efcbcf14e7f13209-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs</a></h2>
+<p class="by">Zhao, Siyan · Hong, Mingyi · Liu, Yang · Hazarika, Devamanyu · Lin, Kaixiang</p><p>ICLR, 2025, pp. 15888–15931</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/71ad539a57b1fd49b19e5c80070cb8b9-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">DreamBench++: A Human-Aligned Benchmark for Personalized Image Generation</a></h2>
+<p class="by">Peng, Yuang · Cui, Yuxin · Tang, Haomiao · Qi, Zekun · Dong, Runpei · Bai, Jing · han, chunrui · Ge, Zheng · Zhang, Xiangyu · Xia, Shu-Tao</p><p>ICLR, 2025, pp. 46010–46032</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2025.findings-emnlp.324/" target="_blank" rel="noopener noreferrer">Drift: Decoding-time Personalized Alignments with Implicit User Preferences</a></h2>
+<p class="by">Kim, Minbeom · Lee, Kang-il · Joo, Seongho · Lee, Hwaran · Thonet, Thibaut · Jung, Kyomin</p><p>Findings of EMNLP, 2025, pp. 6107–6126</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2025.acl-long.1064/" target="_blank" rel="noopener noreferrer">Evaluating Personalized Tool-Augmented LLMs from the Perspectives of Personalization and Proactivity</a></h2>
+<p class="by">Hao, Yupu · Cao, Pengfei · Jin, Zhuoran · Liao, Huanxuan · Chen, Yubo · Liu, Kang · Zhao, Jun</p><p>ACL, 2025, pp. 21897–21935</p></div></article>
+<article data-topic="Personalized language generation" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2025.findings-acl.900/" target="_blank" rel="noopener noreferrer">ExPerT: Effective and Explainable Evaluation of Personalized Long-Form Text Generation</a></h2>
+<p class="by">Salemi, Alireza · Killingback, Julian · Zamani, Hamed</p><p>Findings of ACL, 2025, pp. 17516–17532</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Guo_ImageGem_In-the-wild_Generative_Image_Interaction_Dataset_for_Generative_Model_Personalization_ICCV_2025_paper.pdf" target="_blank" rel="noopener noreferrer">ImageGem: In-the-wild Generative Image Interaction Dataset for Generative Model Personalization</a></h2>
+<p class="by">Guo, Yuanhe · Xie, Linxi · Chen, Zhuoran · Yu, Kangrui · Po, Ryan · Yang, Guandao · Wetzstein, Gordon · Wen, Hongyi</p><p>ICCV, 2025, pp. 19577–19586</p></div></article>
+<article data-topic="Personalized memory" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://openreview.net/pdf?id=6ox8XZGOqP" target="_blank" rel="noopener noreferrer">Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale</a></h2>
+<p class="by">Jiang, Bowen · Hao, Zhuoqun · Cho, Young-Min · Li, Bryan · Yuan, Yuan · Chen, Sihao · Ungar, Lyle · Taylor, Camillo J. · Roth, Dan</p><p>COLM, 2025</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://aclanthology.org/2025.findings-emnlp.521/" target="_blank" rel="noopener noreferrer">LaMP-Cap: Personalized Figure Caption Generation With Multimodal Figure Profiles</a></h2>
+<p class="by">Ng, Ho Yin Sam · Hsu, Edward · Anantha Ramakrishnan, Aashish · Kveton, Branislav · Lipka, Nedim · Dernoncourt, Franck · Lee, Dongwon · Yu, Tong · Kim, Sungchul · Rossi, Ryan A. · Huang, Ting-Hao Kenneth</p><p>Findings of EMNLP, 2025, pp. 9818–9832</p></div></article>
+<article data-topic="Personalized language generation" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2025.emnlp-main.60/" target="_blank" rel="noopener noreferrer">LaMP-QA: A Benchmark for Personalized Long-form Question Answering</a></h2>
+<p class="by">Salemi, Alireza · Zamani, Hamed</p><p>EMNLP, 2025, pp. 1139–1159</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://doi.org/10.1145/3696410.3714842" target="_blank" rel="noopener noreferrer">Large Language Models Empowered Personalized Web Agents</a></h2>
+<p class="by">Cai, Hongru · Li, Yongqi · Wang, Wenjie · Zhu, Fengbin · Shen, Xiaoyu · Li, Wenjie · Chua, Tat-Seng</p><p>WWW, 2025, pp. 198–215</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://aclanthology.org/2025.emnlp-main.1104/" target="_blank" rel="noopener noreferrer">Learning to Ask: When LLM Agents Meet Unclear Instruction</a></h2>
+<p class="by">Wang, Wenxuan · Juluan, Shi · Ling, Zixuan · Chan, Yuk-Kit · Wang, Chaozheng · Lee, Cheryl · Yuan, Youliang · Huang, Jen-tse · Jiao, Wenxiang · Lyu, Michael R.</p><p>EMNLP, 2025, pp. 21773–21784</p></div></article>
+<article data-topic="Personalized memory" data-year="2025" data-state="Proceedings or journal" data-alias="LongMemEval">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory</a></h2>
+<p class="by">Di Wu · Hongwei Wang · Wenhao Yu · Yuwei Zhang · Kai-Wei Chang · Dong Yu</p><p>ICLR, 2025</p></div></article>
+<article data-topic="Personalized memory" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://doi.org/10.3233/FAIA251160" target="_blank" rel="noopener noreferrer">Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory</a></h2>
+<p class="by">Prateek Chhikara · Dev Khant · Saket Aryan · Taranjeet Singh · Deshraj Yadav</p><p>ECAI, 2025, pp. 2993–3000</p></div></article>
+<article data-topic="Personalized memory" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2025.emnlp-main.1318/" target="_blank" rel="noopener noreferrer">Memory OS of AI Agent</a></h2>
+<p class="by">Kang, Jiazheng · Ji, Mingming · Zhao, Zhe · Bai, Ting</p><p>EMNLP, 2025, pp. 25961–25970</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2025.emnlp-main.882/" target="_blank" rel="noopener noreferrer">MiCRo: Mixture Modeling and Context-aware Routing for Personalized Preference Learning</a></h2>
+<p class="by">Shen, Jingyan · Yao, Jiarui · Yang, Rui · Sun, Yifan · Luo, Feng · Pan, Rui · Zhang, Tong · Zhao, Han</p><p>EMNLP, 2025, pp. 17447–17463</p></div></article>
+<article data-topic="Related surveys" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://openreview.net/forum?id=tf6A9EYMo6" target="_blank" rel="noopener noreferrer">Personalization of Large Language Models: A Survey</a></h2>
+<p class="by">Zhang, Zhehao · Rossi, Ryan A. · Kveton, Branislav · Shao, Yijia · Yang, Diyi · Zamani, Hamed · Dernoncourt, Franck · Barrow, Joe · Yu, Tong · Kim, Sungchul · Zhang, Ruiyi · Gu, Jiuxiang · Derr, Tyler · Chen, Hongjie · Wu, Junda · Chen, Xiang · Wang, Zichao · Mitra, Subrata · Lipka, Nedim · Ahmed, Nesreen · Wang, Yu</p><p>Transactions on Machine Learning Research, 2025</p></div></article>
+<article data-topic="Related surveys" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://aclanthology.org/2025.acl-long.1201/" target="_blank" rel="noopener noreferrer">Personalized Generation In Large Model Era: A Survey</a></h2>
+<p class="by">Xu, Yiyan · Zhang, Jinghao · Salemi, Alireza · Hu, Xinting · Wang, Wenjie · Feng, Fuli · Zamani, Hamed · He, Xiangnan · Chua, Tat-Seng</p><p>ACL, 2025, pp. 24607–24649</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2025" data-state="Proceedings or journal" data-alias="Pigeon">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://doi.org/10.1145/3696410.3714843" target="_blank" rel="noopener noreferrer">Personalized Image Generation with Large Multimodal Models</a></h2>
+<p class="by">Xu, Yiyan · Wang, Wenjie · Zhang, Yang · Tang, Biao · Yan, Peng · Feng, Fuli · He, Xiangnan</p><p>WWW, 2025, pp. 264–274</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2025.emnlp-main.1723/" target="_blank" rel="noopener noreferrer">Personalized LLM Decoding via Contrasting Personal Preference</a></h2>
+<p class="by">Bu, Hyungjune · Jung, ChanJoo · Kang, Minjae · Kim, Jaehyung</p><p>EMNLP, 2025, pp. 33958–33978</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://doi.org/10.1109/CVPR52734.2025.00751" target="_blank" rel="noopener noreferrer">Personalized Preference Fine-tuning of Diffusion Models</a></h2>
+<p class="by">Dang, Meihua · Singh, Anikait · Zhou, Linqi · Ermon, Stefano · Song, Jiaming</p><p>CVPR, 2025, pp. 8020–8030</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2025/file/a730abbcd6cf4a371ca9545db5922442-Paper-Conference.pdf" target="_blank" rel="noopener noreferrer">PersonalLLM: Tailoring LLMs to Individual Preferences</a></h2>
+<p class="by">Thomas P. Zollo · Andrew Wei Tung Siah · Naimeng Ye · Ang Li · Hongseok Namkoong</p><p>ICLR, 2025</p></div></article>
+<article data-topic="Personalized memory" data-year="2025" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2025</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://arxiv.org/abs/2512.06688" target="_blank" rel="noopener noreferrer">PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory</a></h2>
+<p class="by">Jiang, Bowen · Yuan, Yuan · Shen, Maohao · Hao, Zhuoqun · Xu, Zhangchen · Chen, Zichen · Liu, Ziyi · Vijjini, Anvesh Rao · He, Jiashu · Yu, Hanchao · Poovendran, Radha · Wornell, Gregory · Ungar, Lyle · Roth, Dan · Chen, Sihao · Taylor, Camillo Jose</p><p>arXiv preprint, 2025</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/75c37811e830bf029584b1c6fac17726-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance</a></h2>
+<p class="by">Lu, Yaxi · Yang, Shenzhi · Qian, Cheng · Chen, Guirong · Luo, Qinyu · Wu, Yesai · Wang, Huadong · Cong, Xin · Zhang, Zhong · Lin, Yankai · Liu, Weiwen · Wang, Yasheng · Liu, Zhiyuan · Liu, Fangming · Sun, Maosong</p><p>ICLR, 2025</p></div></article>
+<article data-topic="Related surveys" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://doi.org/10.1561/3300000050" target="_blank" rel="noopener noreferrer">Recommender Systems Meet Large Language Model Agents: A Survey</a></h2>
+<p class="by">Xi Zhu · Yu Wang · Hang Gao · Wujiang Xu · Chen Wang · Zhiwei Liu · Kun Wang · Mingyu Jin · Linsey Pang · Qingsong Wen · Philip S. Yu · Yongfeng Zhang</p><p>Foundations and Trends in Privacy and Security 7(4), 2025, pp. 247–396</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2025" data-state="Proceedings or journal" data-alias="CFRAG">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://doi.org/10.1145/3726302.3730075" target="_blank" rel="noopener noreferrer">Retrieval Augmented Generation with Collaborative Filtering for Personalized Text Generation</a></h2>
+<p class="by">Teng Shi · Jun Xu · Xiao Zhang · Xiaoxue Zang · Kai Zheng · Yang Song · Han Li</p><p>SIGIR, 2025, pp. 1294–1304</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://aclanthology.org/2025.findings-emnlp.1067/" target="_blank" rel="noopener noreferrer">Stop Playing the Guessing Game! Evaluating Conversational Recommender Systems via Target-free User Simulation</a></h2>
+<p class="by">SungHwan Kim · Kwangwook Seo · Tongyoung Kim · Jinyoung Yeo · Dongha Lee</p><p>Findings of EMNLP, 2025, pp. 19588–19605</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2025.findings-emnlp.275/" target="_blank" rel="noopener noreferrer">Towards Personalized Conversational Sales Agents: Contextual User Profiling for Strategic Action</a></h2>
+<p class="by">Kim, Tongyoung · Lee, Jeongeun · Yoon, SooJin · Kim, SungHwan · Lee, Dongha</p><p>Findings of EMNLP, 2025, pp. 5131–5154</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2025" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2025</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2025.findings-emnlp.916/" target="_blank" rel="noopener noreferrer">When Personalization Meets Reality: A Multi-Faceted Analysis of Personalized Preference Learning</a></h2>
+<p class="by">Dong, Yijiang River · Hu, Tiancheng · Liu, Yinhong · Ustun, Ahmet · Collier, Nigel</p><p>Findings of EMNLP, 2025, pp. 16880–16894</p></div></article>
+<article data-topic="Personalized memory" data-year="2025" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2025</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://arxiv.org/abs/2501.13956" target="_blank" rel="noopener noreferrer">Zep: A Temporal Knowledge Graph Architecture for Agent Memory</a></h2>
+<p class="by">Rasmussen, Preston · Paliychuk, Pavlo · Beauvais, Travis · Ryan, Jack · Chalef, Daniel</p><p>arXiv preprint, 2025</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://proceedings.mlr.press/v235/zhai24a.html" target="_blank" rel="noopener noreferrer">Actions Speak Louder than Words: Trillion-Parameter Sequential Transducers for Generative Recommendations</a></h2>
+<p class="by">Jiaqi Zhai · Lucy Liao · Xing Liu · Yueming Wang · Rui Li · Xuan Cao · Leon Gao · Zhaojie Gong · Fangda Gu · Jiayuan He · Yinghai Lu · Yu Shi</p><p>ICML, 2024, pp. 58484–58509</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://doi.org/10.1145/3589334.3645537" target="_blank" rel="noopener noreferrer">AgentCF: Collaborative Learning with Autonomous Language Agents for Recommender Systems</a></h2>
+<p class="by">Zhang, Junjie · Hou, Yupeng · Xie, Ruobing · Sun, Wenqi · McAuley, Julian · Zhao, Wayne Xin · Lin, Leyu · Wen, Ji-Rong</p><p>WWW, 2024, pp. 3679–3689</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2024" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2024</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://arxiv.org/abs/2411.10109" target="_blank" rel="noopener noreferrer">AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion</a></h2>
+<p class="by">Park, Joon Sung · Zou, Carolyn Q. · Kamphorst, Jonne · Egan, Niles · Shaw, Aaron · Hill, Benjamin Mako · Cai, Carrie · Morris, Meredith Ringel · Liang, Percy · Willer, Robb · Bernstein, Michael S.</p><p>arXiv preprint, 2024</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2024" data-state="Proceedings or journal" data-alias="CIPHER">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://doi.org/10.52202/079017-4349" target="_blank" rel="noopener noreferrer">Aligning LLM Agents by Learning Latent Preference from User Edits</a></h2>
+<p class="by">Ge Gao · Alexey Taymanov · Eduardo Salinas · Paul Mineiro · Dipendra Misra</p><p>NeurIPS, 2024, pp. 136873–136896</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2024.findings-emnlp.592/" target="_blank" rel="noopener noreferrer">Can LLM be a Personalized Judge?</a></h2>
+<p class="by">Dong, Yijiang River · Hu, Tiancheng · Collier, Nigel</p><p>Findings of EMNLP, 2024, pp. 10126–10141</p></div></article>
+<article data-topic="Personalized memory" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2024.eacl-short.11/" target="_blank" rel="noopener noreferrer">Commonsense-augmented Memory Construction and Management in Long-term Conversations via Context-aware Persona Refinement</a></h2>
+<p class="by">Kim, Hana · Ong, Kai · Kim, Seoyeon · Lee, Dongha · Yeo, Jinyoung</p><p>EACL (Short Papers), 2024, pp. 104–123</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2024.emnlp-main.372/" target="_blank" rel="noopener noreferrer">Democratizing Large Language Models via Personalized Parameter-Efficient Fine-tuning</a></h2>
+<p class="by">Tan, Zhaoxuan · Zeng, Qingkai · Tian, Yijun · Liu, Zheyuan · Yin, Bing · Jiang, Meng</p><p>EMNLP, 2024, pp. 6476–6491</p></div></article>
+<article data-topic="Personalized memory" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2024.acl-long.747/" target="_blank" rel="noopener noreferrer">Evaluating Very Long-Term Conversational Memory of LLM Agents</a></h2>
+<p class="by">Maharana, Adyasha · Lee, Dong-Ho · Tulyakov, Sergey · Bansal, Mohit · Barbieri, Francesco · Fang, Yuwei</p><p>ACL, 2024, pp. 13851–13870</p></div></article>
+<article data-topic="Retrieving and adapting personal context" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Retrieving and adapting personal context</div><h2><a href="https://aclanthology.org/2024.findings-emnlp.231/" target="_blank" rel="noopener noreferrer">Guided Profile Generation Improves Personalization with Large Language Models</a></h2>
+<p class="by">Zhang, Jiarui</p><p>Findings of EMNLP, 2024, pp. 4005–4016</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2024" data-state="Proceedings or journal" data-alias="I-AM-G">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://aclanthology.org/2024.emnlp-main.1187/" target="_blank" rel="noopener noreferrer">I-AM-G: Interest Augmented Multimodal Generator for Item Personalization</a></h2>
+<p class="by">Wang, Xianquan · Wu, Likang · Yin, Shukang · Li, Zhi · Chen, Yanjiang · Hu, Feng · Su, Yu · Liu, Qi</p><p>EMNLP, 2024, pp. 21303–21317</p></div></article>
+<article data-topic="Multiple interests and metric learning" data-year="2024" data-state="Proceedings or journal" data-alias="DPCML">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Multiple interests and metric learning</div><h2><a href="https://doi.org/10.1109/tpami.2024.3412687" target="_blank" rel="noopener noreferrer">Improved Diversity-Promoting Collaborative Metric Learning for Recommendation</a></h2>
+<p class="by">Shilong Bao · Qianqian Xu · Zhiyong Yang · Yuan He · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 46(12), 2024, pp. 9004–9022</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2024" data-state="Proceedings or journal" data-alias="NLSI">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2024.findings-naacl.255/" target="_blank" rel="noopener noreferrer">Interpreting User Requests in the Context of Natural Language Standing Instructions</a></h2>
+<p class="by">Moghe, Nikita · Xia, Patrick · Andreas, Jacob · Eisner, Jason · Van Durme, Benjamin · Jhamtani, Harsh</p><p>Findings of NAACL, 2024, pp. 4043–4060</p></div></article>
+<article data-topic="Personalized language generation" data-year="2024" data-state="Proceedings or journal" data-alias="LaMP">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2024.acl-long.399/" target="_blank" rel="noopener noreferrer">LaMP: When Large Language Models Meet Personalization</a></h2>
+<p class="by">Salemi, Alireza · Mysore, Sheshera · Bendersky, Michael · Zamani, Hamed</p><p>ACL, 2024, pp. 7370–7392</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2024.emnlp-main.737/" target="_blank" rel="noopener noreferrer">Learning Personalized Alignment for Evaluating Open-ended Text Generation</a></h2>
+<p class="by">Wang, Danqing · Yang, Kevin · Zhu, Hanlin · Yang, Xiaomeng · Cohen, Andrew · Li, Lei · Tian, Yuandong</p><p>EMNLP, 2024, pp. 13274–13292</p></div></article>
+<article data-topic="Personalized memory" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://doi.org/10.1609/aaai.v38i17.29946" target="_blank" rel="noopener noreferrer">MemoryBank: Enhancing Large Language Models with Long-Term Memory</a></h2>
+<p class="by">Zhong, Wanjun · Guo, Lianghong · Gao, Qiqi · Ye, He · Wang, Yanlin</p><p>AAAI, 2024, pp. 19724–19731</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2024" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2024</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://arxiv.org/abs/2408.02373" target="_blank" rel="noopener noreferrer">Operationalizing Contextual Integrity in Privacy-Conscious Assistants</a></h2>
+<p class="by">Ghalebikesabi, Sahra · Bagdasaryan, Eugene · Yi, Ren · Yona, Itay · Shumailov, Ilia · Pappu, Aneesh · Shi, Chongyang · Weidinger, Laura · Stanforth, Robert · Berrada, Leonard · Kohli, Pushmeet · Huang, Po-Sen · Balle, Borja</p><p>arXiv preprint, 2024</p></div></article>
+<article data-topic="Personalized language generation" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2024.findings-eacl.39/" target="_blank" rel="noopener noreferrer">Personalized Abstractive Summarization by Tri-agent Generation Pipeline</a></h2>
+<p class="by">Xiao, Wen · Xie, Yujia · Carenini, Giuseppe · He, Pengcheng</p><p>Findings of EACL, 2024, pp. 570–581</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/5e1c255653eb98cef13f45b2d337c882-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning</a></h2>
+<p class="by">Poddar, Sriyash · Wan, Yanming · Ivison, Hamish · Gupta, Abhishek · Jaques, Natasha</p><p>NeurIPS, 2024, pp. 52516–52544</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/2024.findings-naacl.271/" target="_blank" rel="noopener noreferrer">RecMind: Large Language Model Powered Agent For Recommendation</a></h2>
+<p class="by">Yancheng Wang · Ziyan Jiang · Zheng Chen · Fan Yang · Yingxue Zhou · Eunah Cho · Xing Fan · Yanbin Lu · Xiaojiang Huang · Yingzhen Yang</p><p>Findings of NAACL, 2024, pp. 4351–4364</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/be2e1b68b44f2419e19f6c35a1b8cf35-Abstract.html" target="_blank" rel="noopener noreferrer">The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models</a></h2>
+<p class="by">Kirk, Hannah R. · Whitefield, Alexander · Rottger, Paul · Bean, Andrew · Margatina, Katerina · Ciro, Juan · Mosquera, Rafael · Bartolo, Max · Williams, Adina · He, He · Vidgen, Bertie · Hale, Scott</p><p>NeurIPS Datasets and Benchmarks Track, 2024, pp. 105236–105344</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2024" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2024</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/297a7a54da76d95f02b04d957a53c7ba-Abstract-Conference.html" target="_blank" rel="noopener noreferrer">Towards Unified Multi-Modal Personalization: Large Vision-Language Models for Generative Recommendation and Beyond</a></h2>
+<p class="by">Wei, Tianxin · Jin, Bowen · Li, Ruirui · Zeng, Hansi · Wang, Zhengyang · Sun, Jianhui · Yin, Qingyu · Lu, Hanqing · Wang, Suhang · He, Jingrui · Tang, Xianfeng</p><p>ICLR, 2024, pp. 9912–9930</p></div></article>
+<article data-topic="Related surveys" data-year="2024" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2024</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Related surveys</div><h2><a href="https://arxiv.org/abs/2402.09660" target="_blank" rel="noopener noreferrer">User Modeling and User Profiling: A Comprehensive Survey</a></h2>
+<p class="by">Purificato, Erasmo · Boratto, Ludovico · De Luca, Ernesto William</p><p>arXiv preprint, 2024</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/3569930" target="_blank" rel="noopener noreferrer">A Critical Study on Data Leakage in Recommender System Offline Evaluation</a></h2>
+<p class="by">Yitong Ji · Aixin Sun · Jie Zhang · Chenliang Li</p><p>ACM Transactions on Information Systems 41(3), 2023, pp. 1–27</p></div></article>
+<article data-topic="Personalized language generation" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2023.findings-emnlp.169/" target="_blank" rel="noopener noreferrer">Accuracy is not enough: Evaluating Personalization in Summarizers</a></h2>
+<p class="by">Vansh, Rahul · Rank, Darsh · Dasgupta, Sourish · Chakraborty, Tanmoy</p><p>Findings of EMNLP, 2023, pp. 2582–2595</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2023.findings-emnlp.393/" target="_blank" rel="noopener noreferrer">Aligning Language Models to User Opinions</a></h2>
+<p class="by">Hwang, EunJeong · Majumder, Bodhisattwa · Tandon, Niket</p><p>Findings of EMNLP, 2023, pp. 5906–5919</p></div></article>
+<article data-topic="Ranking foundations" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://doi.org/10.1109/TPAMI.2023.3303943" target="_blank" rel="noopener noreferrer">AUC-Oriented Domain Adaptation: From Theory to Algorithm</a></h2>
+<p class="by">Zhiyong Yang · Qianqian Xu · Shilong Bao · Peisong Wen · Yuan He · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 45(12), 2023, pp. 14161–14174</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/3544548.3581196" target="_blank" rel="noopener noreferrer">Co-Writing with Opinionated Language Models Affects Users&#x27; Views</a></h2>
+<p class="by">Jakesch, Maurice · Bhat, Advait · Buschek, Daniel · Zalmanson, Lior · Naaman, Mor</p><p>CHI, 2023, pp. 1–22</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://doi.org/10.1145/3539618.3591663" target="_blank" rel="noopener noreferrer">Diffusion Recommender Model</a></h2>
+<p class="by">Wenjie Wang · Yiyan Xu · Fuli Feng · Xinyu Lin · Xiangnan He · Tat-Seng Chua</p><p>SIGIR, 2023, pp. 832–841</p></div></article>
+<article data-topic="Visual and multimodal personalization" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Visual and multimodal personalization</div><h2><a href="https://doi.org/10.1109/cvpr52729.2023.02155" target="_blank" rel="noopener noreferrer">DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation</a></h2>
+<p class="by">Ruiz, Nataniel · Li, Yuanzhen · Jampani, Varun · Pritch, Yael · Rubinstein, Michael · Aberman, Kfir</p><p>CVPR, 2023, pp. 22500–22510</p></div></article>
+<article data-topic="Personalized language generation" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2023.emnlp-main.154/" target="_blank" rel="noopener noreferrer">Learning Retrieval Augmentation for Personalized Dialogue Generation</a></h2>
+<p class="by">Huang, Qiushi · Fu, Shuai · Liu, Xubo · Wang, Wenwu · Ko, Tom · Zhang, Yu · Tang, Lilian</p><p>EMNLP, 2023, pp. 2523–2540</p></div></article>
+<article data-topic="Personalized memory" data-year="2023" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2023</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://arxiv.org/abs/2310.08560" target="_blank" rel="noopener noreferrer">MemGPT: Towards LLMs as Operating Systems</a></h2>
+<p class="by">Packer, Charles · Wooders, Sarah · Lin, Kevin · Fang, Vivian · Patil, Shishir G. · Stoica, Ion · Gonzalez, Joseph E.</p><p>arXiv preprint, 2023</p></div></article>
+<article data-topic="Ranking foundations" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://doi.org/10.1109/TPAMI.2022.3185311" target="_blank" rel="noopener noreferrer">Optimizing Two-Way Partial AUC With an End-to-End Framework</a></h2>
+<p class="by">Zhiyong Yang · Qianqian Xu · Shilong Bao · Yuan He · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 45(8), 2023, pp. 10228–10246</p></div></article>
+<article data-topic="Personalized language generation" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2023.findings-eacl.18/" target="_blank" rel="noopener noreferrer">PePe: Personalized Post-editing Model utilizing User-generated Post-edits</a></h2>
+<p class="by">Lee, Jihyeon · Kim, Taehee · Tae, Yunwon · Park, Cheonbok · Choo, Jaegul</p><p>Findings of EACL, 2023, pp. 239–253</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2023" data-state="Proceedings or journal" data-alias="TIGER">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://doi.org/10.52202/075280-0452" target="_blank" rel="noopener noreferrer">Recommender Systems with Generative Retrieval</a></h2>
+<p class="by">Shashank Rajput · Nikhil Mehta · Anima Singh · Raghunandan Hulikal Keshavan · Trung Vu · Lukasz Heldt · Lichan Hong · Yi Tay · Vinh Tran · Jonah Samost · Maciej Kula · Ed Chi · Maheswaran Sathiamoorthy</p><p>NeurIPS, 2023, pp. 10299–10315</p></div></article>
+<article data-topic="Multiple interests and metric learning" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Multiple interests and metric learning</div><h2><a href="https://doi.org/10.1109/tpami.2022.3141095" target="_blank" rel="noopener noreferrer">Rethinking Collaborative Metric Learning: Toward an Efficient Alternative Without Negative Sampling</a></h2>
+<p class="by">Shilong Bao · Qianqian Xu · Zhiyong Yang · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 45(1), 2023, pp. 1017–1035</p></div></article>
+<article data-topic="Ranking foundations" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://doi.org/10.1109/TPAMI.2023.3303934" target="_blank" rel="noopener noreferrer">Revisiting AUC-Oriented Adversarial Training With Loss-Agnostic Perturbations</a></h2>
+<p class="by">Zhiyong Yang · Qianqian Xu · Wenzheng Hou · Shilong Bao · Yuan He · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 45(12), 2023, pp. 15494–15511</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1038/s41598-023-34192-x" target="_blank" rel="noopener noreferrer">Tailoring Recommendation Algorithms to Ideal Preferences Makes Users Better Off</a></h2>
+<p class="by">Poruz Khambatta · Shwetha Mariadassou · Joshua Morris · S. Christian Wheeler</p><p>Scientific Reports 13(1), 2023, article 9325</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2023" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2023</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2023.findings-emnlp.832/" target="_blank" rel="noopener noreferrer">You Are What You Annotate: Towards Better Models through Annotator Representations</a></h2>
+<p class="by">Deng, Naihao · Zhang, Xinliang Frederick · Liu, Siyang · Wu, Winston · Wang, Lu · Mihalcea, Rada</p><p>Findings of EMNLP, 2023, pp. 12475–12498</p></div></article>
+<article data-topic="Ranking foundations" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://proceedings.mlr.press/v162/hou22b.html" target="_blank" rel="noopener noreferrer">AdAUC: End-to-end Adversarial AUC Optimization Against Long-tail Problems</a></h2>
+<p class="by">Wenzheng Hou · Qianqian Xu · Zhiyong Yang · Shilong Bao · Yuan He · Qingming Huang</p><p>ICML, 2022, pp. 8903–8925</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/3477495.3531937" target="_blank" rel="noopener noreferrer">Are Graph Augmentations Necessary?: Simple Graph Contrastive Learning for Recommendation</a></h2>
+<p class="by">Junliang Yu · Hongzhi Yin · Xin Xia · Tong Chen · Lizhen Cui · Quoc Viet Hung Nguyen</p><p>SIGIR, 2022, pp. 1294–1303</p></div></article>
+<article data-topic="Ranking foundations" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://doi.org/10.52202/068431-2802" target="_blank" rel="noopener noreferrer">Asymptotically Unbiased Instance-Wise Regularized Partial AUC Optimization: Theory and Algorithm</a></h2>
+<p class="by">Huiyang Shao · Qianqian Xu · Zhiyong Yang · Shilong Bao · Qingming Huang</p><p>NeurIPS 35, 2022, pp. 38667–38679</p></div></article>
+<article data-topic="Personalized memory" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized memory</div><h2><a href="https://aclanthology.org/2022.acl-long.356/" target="_blank" rel="noopener noreferrer">Beyond Goldfish Memory: Long-Term Open-Domain Conversation</a></h2>
+<p class="by">Xu, Jing · Szlam, Arthur · Weston, Jason</p><p>ACL, 2022, pp. 5180–5197</p></div></article>
+<article data-topic="Personalized language generation" data-year="2022" data-state="Proceedings or journal" data-alias="CoAuthor">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://doi.org/10.1145/3491102.3502030" target="_blank" rel="noopener noreferrer">CoAuthor: Designing a Human-AI Collaborative Writing Dataset for Exploring Language Model Capabilities</a></h2>
+<p class="by">Lee, Mina · Liang, Percy · Yang, Qian</p><p>CHI, 2022, pp. 1–19</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/3511808.3557220" target="_blank" rel="noopener noreferrer">KuaiRec: A Fully-observed Dataset and Insights for Evaluating Recommender Systems</a></h2>
+<p class="by">Chongming Gao · Shijun Li · Wenqiang Lei · Jiawei Chen · Biao Li · Peng Jiang · Xiangnan He · Jiaxin Mao · Tat-Seng Chua</p><p>CIKM, 2022, pp. 540–550</p></div></article>
+<article data-topic="Ranking foundations" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://doi.org/10.1109/TPAMI.2021.3101125" target="_blank" rel="noopener noreferrer">Learning With Multiclass AUC: Theory and Algorithms</a></h2>
+<p class="by">Zhiyong Yang · Qianqian Xu · Shilong Bao · Xiaochun Cao · Qingming Huang</p><p>IEEE Transactions on Pattern Analysis and Machine Intelligence 44(11), 2022, pp. 7747–7763</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2022" data-state="Proceedings or journal" data-alias="P5">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://doi.org/10.1145/3523227.3546767" target="_blank" rel="noopener noreferrer">Recommendation as Language Processing (RLP): A Unified Pretrain, Personalized Prompt &amp; Predict Paradigm (P5)</a></h2>
+<p class="by">Shijie Geng · Shuchang Liu · Zuohui Fu · Yingqiang Ge · Yongfeng Zhang</p><p>RecSys, 2022, pp. 299–315</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2022" data-state="Preprint" data-alias="">
+<div class="stamp"><b>2022</b><span>Preprint</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://arxiv.org/abs/2211.14219" target="_blank" rel="noopener noreferrer">The Informational Role of Online Recommendations: Evidence from a Field Experiment</a></h2>
+<p class="by">Aridor, Guy · Goncalves, Duarte · Kluver, Daniel · Kong, Ruoyan · Konstan, Joseph</p><p>arXiv preprint, 2022</p></div></article>
+<article data-topic="Multiple interests and metric learning" data-year="2022" data-state="Proceedings or journal" data-alias="DPCML">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Multiple interests and metric learning</div><h2><a href="https://doi.org/10.52202/068431-0178" target="_blank" rel="noopener noreferrer">The Minority Matters: A Diversity-Promoting Collaborative Metric Learning Algorithm</a></h2>
+<p class="by">Shilong Bao · Qianqian Xu · Zhiyong Yang · Yuan He · Xiaochun Cao · Qingming Huang</p><p>NeurIPS, 2022, pp. 2451–2464</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/3534678.3539253" target="_blank" rel="noopener noreferrer">Towards Representation Alignment and Uniformity in Collaborative Filtering</a></h2>
+<p class="by">Chenyang Wang · Yuanqing Yu · Weizhi Ma · Min Zhang · Chong Chen · Yiqun Liu · Shaoping Ma</p><p>KDD, 2022, pp. 1816–1825</p></div></article>
+<article data-topic="Preference learning and alignment" data-year="2022" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2022</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Preference learning and alignment</div><h2><a href="https://aclanthology.org/2022.emnlp-main.500/" target="_blank" rel="noopener noreferrer">Unifying Data Perspectivism and Personalization: An Application to Social Norms</a></h2>
+<p class="by">Plepi, Joan · Neuendorf, Bela · Flek, Lucie · Welch, Charles</p><p>EMNLP, 2022, pp. 7391–7402</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2021" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2021</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1007/s11257-020-09277-1" target="_blank" rel="noopener noreferrer">Empirical analysis of session-based recommendation algorithms: A comparison of neural and non-neural approaches</a></h2>
+<p class="by">Malte Ludewig · Noemi Mauro · Sara Latifi · Dietmar Jannach</p><p>User Modeling and User-Adapted Interaction 31(1), 2021, pp. 149–181</p></div></article>
+<article data-topic="Personalized language generation" data-year="2021" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2021</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/2021.acl-long.383/" target="_blank" rel="noopener noreferrer">Personalized Transformer for Explainable Recommendation</a></h2>
+<p class="by">Li, Lei · Zhang, Yongfeng · Chen, Li</p><p>ACL-IJCNLP, 2021, pp. 4947–4957</p></div></article>
+<article data-topic="Ranking foundations" data-year="2021" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2021</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Ranking foundations</div><h2><a href="https://proceedings.mlr.press/v139/yang21k.html" target="_blank" rel="noopener noreferrer">When All We Need is a Piece of the Pie: A Generic Framework for Optimizing Two-way Partial AUC</a></h2>
+<p class="by">Zhiyong Yang · Qianqian Xu · Shilong Bao · Yuan He · Xiaochun Cao · Qingming Huang</p><p>ICML, 2021, pp. 11820–11829</p></div></article>
+<article data-topic="Multiple interests and metric learning" data-year="2020" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2020</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Multiple interests and metric learning</div><h2><a href="https://doi.org/10.1145/3394486.3403344" target="_blank" rel="noopener noreferrer">Controllable Multi-Interest Framework for Recommendation</a></h2>
+<p class="by">Yukuo Cen · Jianwei Zhang · Xu Zou · Chang Zhou · Hongxia Yang · Jie Tang</p><p>KDD, 2020, pp. 2942–2951</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2020" data-state="Proceedings or journal" data-alias="EAR">
+<div class="stamp"><b>2020</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.1145/3336191.3371769" target="_blank" rel="noopener noreferrer">Estimation–Action–Reflection: Towards Deep Interaction Between Conversational and Recommender Systems</a></h2>
+<p class="by">Wenqiang Lei · Xiangnan He · Yisong Miao · Qingyun Wu · Richang Hong · Min-Yen Kan · Tat-Seng Chua</p><p>WSDM, 2020, pp. 304–312</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2020" data-state="Proceedings or journal" data-alias="LightGCN">
+<div class="stamp"><b>2020</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/3397271.3401063" target="_blank" rel="noopener noreferrer">LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation</a></h2>
+<p class="by">Xiangnan He · Kuan Deng · Xiang Wang · Yan Li · YongDong Zhang · Meng Wang</p><p>SIGIR, 2020, pp. 639–648</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2020" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2020</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/3394486.3403226" target="_blank" rel="noopener noreferrer">On Sampled Metrics for Item Recommendation</a></h2>
+<p class="by">Walid Krichene · Steffen Rendle</p><p>KDD, 2020, pp. 1748–1757</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2020" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2020</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/3391403.3399532" target="_blank" rel="noopener noreferrer">The Engagement-Diversity Connection: Evidence from a Field Experiment on Spotify</a></h2>
+<p class="by">David Holtz · Ben Carterette · Praveen Chandar · Zahra Nazari · Henriette Cramer · Sinan Aral</p><p>ACM EC, 2020, pp. 75–76</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/3298689.3347058" target="_blank" rel="noopener noreferrer">Are we really making much progress? A worrying analysis of recent neural recommendation approaches</a></h2>
+<p class="by">Ferrari Dacrema, Maurizio · Paolo Cremonesi · Dietmar Jannach</p><p>RecSys, 2019, pp. 101–109</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2019" data-state="Proceedings or journal" data-alias="BERT4Rec">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/3357384.3357895" target="_blank" rel="noopener noreferrer">BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer</a></h2>
+<p class="by">Fei Sun · Jun Liu · Jian Wu · Changhua Pei · Xiao Lin · Wenwu Ou · Peng Jiang</p><p>CIKM, 2019, pp. 1441–1450</p></div></article>
+<article data-topic="Multiple interests and metric learning" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Multiple interests and metric learning</div><h2><a href="https://doi.org/10.1145/3343031.3350915" target="_blank" rel="noopener noreferrer">Collaborative Preference Embedding against Sparse Labels</a></h2>
+<p class="by">Shilong Bao · Qianqian Xu · Ke Ma · Zhiyong Yang · Xiaochun Cao · Qingming Huang</p><p>ACM MM, 2019, pp. 2079–2087</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1609/aaai.v33i01.33015941" target="_blank" rel="noopener noreferrer">Deep Interest Evolution Network for Click-Through Rate Prediction</a></h2>
+<p class="by">Guorui Zhou · Na Mou · Ying Fan · Qi Pi · Weijie Bian · Chang Zhou · Xiaoqiang Zhu · Kun Gai</p><p>AAAI, 2019, pp. 5941–5948</p></div></article>
+<article data-topic="Personalized agents and tool use" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized agents and tool use</div><h2><a href="https://aclanthology.org/N19-2007/" target="_blank" rel="noopener noreferrer">Goal-Oriented End-to-End Conversational Models with Profile Features in a Real-World Setting</a></h2>
+<p class="by">Lu, Yichao · Srivastava, Manisha · Kramer, Jared · Elfardy, Heba · Kahn, Andrea · Wang, Song · Bhardwaj, Vikas</p><p>NAACL-HLT (Industry Papers), 2019, pp. 48–55</p></div></article>
+<article data-topic="Initiative and delegation" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Initiative and delegation</div><h2><a href="https://doi.org/10.1145/3290605.3300233" target="_blank" rel="noopener noreferrer">Guidelines for Human-AI Interaction</a></h2>
+<p class="by">Amershi, Saleema · Weld, Dan · Vorvoreanu, Mihaela · Fourney, Adam · Nushi, Besmira · Collisson, Penny · Suh, Jina · Iqbal, Shamsi · Bennett, Paul N. · Inkpen, Kori · Teevan, Jaime · Kikin-Gil, Ruth · Horvitz, Eric</p><p>CHI, 2019, pp. 1–13</p></div></article>
+<article data-topic="Multiple interests and metric learning" data-year="2019" data-state="Proceedings or journal" data-alias="MIND">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Multiple interests and metric learning</div><h2><a href="https://doi.org/10.1145/3357384.3357814" target="_blank" rel="noopener noreferrer">Multi-Interest Network with Dynamic Routing for Recommendation at Tmall</a></h2>
+<p class="by">Chao Li · Zhiyuan Liu · Mengmeng Wu · Yuchi Xu · Huan Zhao · Pipei Huang · Guoliang Kang · Qiwei Chen · Wei Li · Dik Lun Lee</p><p>CIKM, 2019, pp. 2615–2623</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/3331184.3331267" target="_blank" rel="noopener noreferrer">Neural Graph Collaborative Filtering</a></h2>
+<p class="by">Xiang Wang · Xiangnan He · Meng Wang · Fuli Feng · Tat-Seng Chua</p><p>SIGIR, 2019, pp. 165–174</p></div></article>
+<article data-topic="Personalized language generation" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/P19-1542/" target="_blank" rel="noopener noreferrer">Personalizing Dialogue Agents via Meta-Learning</a></h2>
+<p class="by">Madotto, Andrea · Lin, Zhaojiang · Wu, Chien-Sheng · Fung, Pascale</p><p>ACL, 2019, pp. 5454–5459</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.1145/3292500.3330668" target="_blank" rel="noopener noreferrer">Reinforcement Learning to Optimize Long-term User Engagement in Recommender Systems</a></h2>
+<p class="by">Lixin Zou · Long Xia · Zhuoye Ding · Jiaxing Song · Weidong Liu · Dawei Yin</p><p>KDD, 2019, pp. 2810–2818</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.24963/ijcai.2019/360" target="_blank" rel="noopener noreferrer">SlateQ: A Tractable Decomposition for Reinforcement Learning with Recommendation Sets</a></h2>
+<p class="by">Eugene Ie · Vihan Jain · Jing Wang · Sanmit Narvekar · Ritesh Agarwal · Rui Wu · Heng-Tze Cheng · Tushar Chandra · Craig Boutilier</p><p>IJCAI, 2019, pp. 2592–2599</p></div></article>
+<article data-topic="Personalized language generation" data-year="2019" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2019</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/D19-1319/" target="_blank" rel="noopener noreferrer">Towards Controllable and Personalized Review Generation</a></h2>
+<p class="by">Li, Pan · Tuzhilin, Alexander</p><p>EMNLP-IJCNLP, 2019, pp. 3237–3245</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2018" data-state="Proceedings or journal" data-alias="DIN">
+<div class="stamp"><b>2018</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/3219819.3219823" target="_blank" rel="noopener noreferrer">Deep Interest Network for Click-Through Rate Prediction</a></h2>
+<p class="by">Guorui Zhou · Xiaoqiang Zhu · Chenru Song · Ying Fan · Han Zhu · Xiao Ma · Yanghui Yan · Junqi Jin · Han Li · Kun Gai</p><p>KDD, 2018, pp. 1059–1068</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2018" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2018</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/3240323.3240370" target="_blank" rel="noopener noreferrer">How Algorithmic Confounding in Recommendation Systems Increases Homogeneity and Decreases Utility</a></h2>
+<p class="by">Allison J. B. Chaney · Brandon M. Stewart · Barbara E. Engelhardt</p><p>RecSys, 2018, pp. 224–232</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2018" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2018</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/3159652.3159656" target="_blank" rel="noopener noreferrer">Personalized Top-N Sequential Recommendation via Convolutional Sequence Embedding</a></h2>
+<p class="by">Jiaxi Tang · Ke Wang</p><p>WSDM, 2018, pp. 565–573</p></div></article>
+<article data-topic="Personalized language generation" data-year="2018" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2018</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/P18-1205/" target="_blank" rel="noopener noreferrer">Personalizing Dialogue Agents: I have a dog, do you have pets too?</a></h2>
+<p class="by">Zhang, Saizheng · Dinan, Emily · Urbanek, Jack · Szlam, Arthur · Kiela, Douwe · Weston, Jason</p><p>ACL, 2018, pp. 2204–2213</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2018" data-state="Proceedings or journal" data-alias="SASRec">
+<div class="stamp"><b>2018</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1109/icdm.2018.00035" target="_blank" rel="noopener noreferrer">Self-Attentive Sequential Recommendation</a></h2>
+<p class="by">Wang-Cheng Kang · Julian McAuley</p><p>ICDM, 2018, pp. 197–206</p></div></article>
+<article data-topic="Generative retrieval and list construction" data-year="2018" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2018</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Generative retrieval and list construction</div><h2><a href="https://doi.org/10.1145/3178876.3186150" target="_blank" rel="noopener noreferrer">Variational Autoencoders for Collaborative Filtering</a></h2>
+<p class="by">Dawen Liang · Rahul G. Krishnan · Matthew D. Hoffman · Tony Jebara</p><p>WWW, 2018, pp. 689–698</p></div></article>
+<article data-topic="Multiple interests and metric learning" data-year="2017" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2017</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Multiple interests and metric learning</div><h2><a href="https://doi.org/10.1145/3038912.3052639" target="_blank" rel="noopener noreferrer">Collaborative Metric Learning</a></h2>
+<p class="by">Cheng-Kang Hsieh · Longqi Yang · Yin Cui · Tsung-Yi Lin · Serge Belongie · Deborah Estrin</p><p>WWW, 2017, pp. 193–201</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2017" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2017</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.24963/ijcai.2017/239" target="_blank" rel="noopener noreferrer">DeepFM: A Factorization-Machine based Neural Network for CTR Prediction</a></h2>
+<p class="by">Huifeng Guo · Ruiming Tang · Yunming Ye · Zhenguo Li · Xiuqiang He</p><p>IJCAI, 2017, pp. 1725–1731</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2017" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2017</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/3038912.3052569" target="_blank" rel="noopener noreferrer">Neural Collaborative Filtering</a></h2>
+<p class="by">Xiangnan He · Lizi Liao · Hanwang Zhang · Liqiang Nie · Xia Hu · Tat-Seng Chua</p><p>WWW, 2017, pp. 173–182</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2017" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2017</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/3018661.3018689" target="_blank" rel="noopener noreferrer">Recurrent Recommender Networks</a></h2>
+<p class="by">Chao-Yuan Wu · Amr Ahmed · Alex Beutel · Alexander J. Smola · How Jing</p><p>WSDM, 2017, pp. 495–503</p></div></article>
+<article data-topic="Personalized language generation" data-year="2016" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2016</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Personalized language generation</div><h2><a href="https://aclanthology.org/P16-1094/" target="_blank" rel="noopener noreferrer">A Persona-Based Neural Conversation Model</a></h2>
+<p class="by">Li, Jiwei · Galley, Michel · Brockett, Chris · Spithourakis, Georgios · Gao, Jianfeng · Dolan, Bill</p><p>ACL, 2016, pp. 994–1003</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2016" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2016</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://mlanthology.org/ijcai/2016/teso2016ijcai-constructive/" target="_blank" rel="noopener noreferrer">Constructive Preference Elicitation by Setwise Max-Margin Learning</a></h2>
+<p class="by">Stefano Teso · Andrea Passerini · Paolo Viappiani</p><p>IJCAI, 2016, pp. 2067–2073</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2016" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2016</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/2959100.2959190" target="_blank" rel="noopener noreferrer">Deep Neural Networks for YouTube Recommendations</a></h2>
+<p class="by">Paul Covington · Jay Adams · Emre Sargin</p><p>RecSys, 2016, pp. 191–198</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2016" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2016</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://proceedings.mlr.press/v48/schnabel16.html" target="_blank" rel="noopener noreferrer">Recommendations as Treatments: Debiasing Learning and Evaluation</a></h2>
+<p class="by">Tobias Schnabel · Adith Swaminathan · Ashudeep Singh · Navin Chandak · Thorsten Joachims</p><p>ICML, 2016, pp. 1670–1679</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2016" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2016</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://openreview.net/forum?id=yoffK5KZSgQ" target="_blank" rel="noopener noreferrer">Session-based Recommendations with Recurrent Neural Networks</a></h2>
+<p class="by">Balazs Hidasi · Alexandros Karatzoglou · Linas Baltrunas · Domonkos Tikk</p><p>ICLR, 2016</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2013" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2013</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/2507157.2507163" target="_blank" rel="noopener noreferrer">Hidden factors and hidden topics: understanding rating dimensions with review text</a></h2>
+<p class="by">Julian McAuley · Jure Leskovec</p><p>RecSys, 2013, pp. 165–172</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2013" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2013</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.1145/2505515.2505690" target="_blank" rel="noopener noreferrer">Interactive collaborative filtering</a></h2>
+<p class="by">Xiaoxue Zhao · Weinan Zhang · Jun Wang</p><p>CIKM, 2013, pp. 1411–1420</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2012" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2012</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1007/s11257-011-9118-4" target="_blank" rel="noopener noreferrer">Explaining the User Experience of Recommender Systems</a></h2>
+<p class="by">Bart P. Knijnenburg · Martijn C. Willemsen · Zeno Gantner · Hakan Soncu · Chris Newell</p><p>User Modeling and User-Adapted Interaction 22(4–5), 2012, pp. 441–504</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2012" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2012</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/2348283.2348312" target="_blank" rel="noopener noreferrer">Modeling the Impact of Short- and Long-Term Behavior on Search Personalization</a></h2>
+<p class="by">Paul N. Bennett · Ryen W. White · Wei Chu · Susan T. Dumais · Peter Bailey · Fedor Borisyuk · Xiaoyuan Cui</p><p>SIGIR, 2012, pp. 185–194</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2011" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2011</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://mlanthology.org/icml/2011/dudik2011icml-doubly/" target="_blank" rel="noopener noreferrer">Doubly Robust Policy Evaluation and Learning</a></h2>
+<p class="by">Miroslav Dudik · John Langford · Lihong Li</p><p>ICML, 2011, pp. 1097–1104</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="2011" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2011</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1145/1989734.1989744" target="_blank" rel="noopener noreferrer">PTIME: Personalized assistance for calendaring</a></h2>
+<p class="by">Pauline M. Berry · Melinda Gervasio · Bart Peintner · Neil Yorke-Smith</p><p>ACM Transactions on Intelligent Systems and Technology 2(4), 2011, pp. 40:1–40:22</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2011" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2011</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.1145/1935826.1935878" target="_blank" rel="noopener noreferrer">Unbiased offline evaluation of contextual-bandit-based news article recommendation algorithms</a></h2>
+<p class="by">Lihong Li · Wei Chu · John Langford · Xuanhui Wang</p><p>WSDM, 2011, pp. 297–306</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2010" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2010</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.1145/1772690.1772758" target="_blank" rel="noopener noreferrer">A contextual-bandit approach to personalized news article recommendation</a></h2>
+<p class="by">Lihong Li · Wei Chu · John Langford · Robert E. Schapire</p><p>WWW, 2010, pp. 661–670</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2010" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2010</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/1772690.1772773" target="_blank" rel="noopener noreferrer">Factorizing personalized Markov chains for next-basket recommendation</a></h2>
+<p class="by">Steffen Rendle · Christoph Freudenthaler · Lars Schmidt-Thieme</p><p>WWW, 2010, pp. 811–820</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2009" data-state="Proceedings or journal" data-alias="BPR">
+<div class="stamp"><b>2009</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://www.auai.org/uai2009/papers/UAI2009_0139_48141db02b9f0b02bc7158819ebfa2c7.pdf" target="_blank" rel="noopener noreferrer">BPR: Bayesian Personalized Ranking from Implicit Feedback</a></h2>
+<p class="by">Steffen Rendle · Christoph Freudenthaler · Zeno Gantner · Lars Schmidt-Thieme</p><p>UAI, 2009, pp. 452–461</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2009" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2009</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/1557019.1557072" target="_blank" rel="noopener noreferrer">Collaborative Filtering with Temporal Dynamics</a></h2>
+<p class="by">Yehuda Koren</p><p>KDD, 2009, pp. 447–456</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2009" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2009</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/1639714.1639717" target="_blank" rel="noopener noreferrer">Collaborative Prediction and Ranking with Non-Random Missing Data</a></h2>
+<p class="by">Benjamin M. Marlin · Richard S. Zemel</p><p>RecSys, 2009, pp. 5–12</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2008" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2008</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1109/icdm.2008.22" target="_blank" rel="noopener noreferrer">Collaborative Filtering for Implicit Feedback Datasets</a></h2>
+<p class="by">Yifan Hu · Yehuda Koren · Chris Volinsky</p><p>ICDM, 2008, pp. 263–272</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2008" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2008</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/1401890.1401944" target="_blank" rel="noopener noreferrer">Factorization meets the neighborhood: a multifaceted collaborative filtering model</a></h2>
+<p class="by">Yehuda Koren</p><p>KDD, 2008, pp. 426–434</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2008" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2008</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/1390334.1390364" target="_blank" rel="noopener noreferrer">To Personalize or Not to Personalize: Modeling Queries with Variation in User Intent</a></h2>
+<p class="by">Jaime Teevan · Susan T. Dumais · Daniel J. Liebling</p><p>SIGIR, 2008, pp. 163–170</p></div></article>
+<article data-topic="Sequences and personalized search" data-year="2007" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2007</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Sequences and personalized search</div><h2><a href="https://doi.org/10.1145/1242572.1242651" target="_blank" rel="noopener noreferrer">A Large-scale Evaluation and Analysis of Personalized Search Strategies</a></h2>
+<p class="by">Zhicheng Dou · Ruihua Song · Ji-Rong Wen</p><p>WWW, 2007, pp. 581–590</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2007" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2007</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.1145/1297231.1297244" target="_blank" rel="noopener noreferrer">Incorporating user control into recommender systems based on naive bayesian classification</a></h2>
+<p class="by">Verus Pronk · Wim Verhaegh · Adolf Proidl · Marco Tiemann</p><p>RecSys, 2007, pp. 73–80</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2006" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2006</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://cdn.aaai.org/AAAI/2006/AAAI06-025.pdf" target="_blank" rel="noopener noreferrer">Evaluating Critiquing-based Recommender Agents</a></h2>
+<p class="by">Li Chen · Pearl Pu</p><p>AAAI, 2006, pp. 157–162</p></div></article>
+<article data-topic="Outcomes and evaluation" data-year="2006" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2006</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Outcomes and evaluation</div><h2><a href="https://doi.org/10.2753/mis0742-1222230303" target="_blank" rel="noopener noreferrer">Personalized Content Recommendation and User Satisfaction: Theoretical Synthesis and Empirical Findings</a></h2>
+<p class="by">Ting-Peng Liang · Hung-Jen Lai · Yi-Cheng Ku</p><p>Journal of Management Information Systems 23(3), 2006, pp. 45–70</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2005" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2005</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://www.jmlr.org/papers/v6/shani05a.html" target="_blank" rel="noopener noreferrer">An MDP-Based Recommender System</a></h2>
+<p class="by">Guy Shani · David Heckerman · Ronen I. Brafman</p><p>Journal of Machine Learning Research 6, 2005, pp. 1265–1295</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2005" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2005</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://ijcai.org/proceedings/2005/19" target="_blank" rel="noopener noreferrer">Regret-based Utility Elicitation in Constraint-based Decision Problems</a></h2>
+<p class="by">Craig Boutilier · Relu Patrascu · Pascal Poupart · Dale Schuurmans</p><p>IJCAI, 2005, pp. 929–933</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2005" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2005</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1137/1.9781611972757.43" target="_blank" rel="noopener noreferrer">Slope One Predictors for Online Rating-Based Collaborative Filtering</a></h2>
+<p class="by">Daniel Lemire · Anna Maclachlan</p><p>SDM, 2005, pp. 471–475</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="2004" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2004</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1145/985692.985704" target="_blank" rel="noopener noreferrer">A Comparison of Static, Adaptive, and Adaptable Menus</a></h2>
+<p class="by">Leah Findlater · Joanna McGrenere</p><p>CHI, 2004, pp. 89–96</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2004" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2004</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.1613/jair.1318" target="_blank" rel="noopener noreferrer">A Personalized System for Conversational Recommendations</a></h2>
+<p class="by">Cynthia A. Thompson · Mehmet H. Goker · Pat Langley</p><p>Journal of Artificial Intelligence Research 21, 2004, pp. 393–428</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2004" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2004</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/1015330.1015437" target="_blank" rel="noopener noreferrer">The Multiple Multiplicative Factor Model for Collaborative Filtering</a></h2>
+<p class="by">Benjamin Marlin · Richard S. Zemel</p><p>ICML, 2004</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2003" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2003</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://www.cs.toronto.edu/~cebly/Papers/_download_/acf.pdf" target="_blank" rel="noopener noreferrer">Active Collaborative Filtering</a></h2>
+<p class="by">Craig Boutilier · Richard S. Zemel · Benjamin Marlin</p><p>UAI, 2003, pp. 98–106</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2003" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2003</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1109/mic.2003.1167344" target="_blank" rel="noopener noreferrer">Amazon.com Recommendations: Item-to-Item Collaborative Filtering</a></h2>
+<p class="by">G. Linden · B. Smith · J. York</p><p>IEEE Internet Computing 7(1), 2003, pp. 76–80</p></div></article>
+<article data-topic="Elicitation and interactive recommendation" data-year="2002" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2002</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Elicitation and interactive recommendation</div><h2><a href="https://doi.org/10.1145/502716.502737" target="_blank" rel="noopener noreferrer">Getting to Know You: Learning New User Preferences in Recommender Systems</a></h2>
+<p class="by">Al Mamunur Rashid · Istvan Albert · Dan Cosley · Shyong K. Lam · Sean M. McNee · Joseph A. Konstan · John Riedl</p><p>IUI, 2002, pp. 127–134</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="2001" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>2001</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://doi.org/10.1145/371920.372071" target="_blank" rel="noopener noreferrer">Item-based collaborative filtering recommendation algorithms</a></h2>
+<p class="by">Badrul Sarwar · George Karypis · Joseph Konstan · John Riedl</p><p>WWW, 2001, pp. 285–295</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1999" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1999</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1145/302979.303030" target="_blank" rel="noopener noreferrer">Principles of Mixed-Initiative User Interfaces</a></h2>
+<p class="by">Horvitz, Eric</p><p>CHI, 1999, pp. 159–166</p></div></article>
+<article data-topic="Learning from sparse preferences" data-year="1998" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1998</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Learning from sparse preferences</div><h2><a href="https://mlanthology.org/icml/1998/billsus1998icml-learning/" target="_blank" rel="noopener noreferrer">Learning Collaborative Information Filters</a></h2>
+<p class="by">Daniel Billsus · Michael J. Pazzani</p><p>ICML, 1998, pp. 46–54</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1998" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1998</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://www.erichorvitz.com/lumiere.htm" target="_blank" rel="noopener noreferrer">The Lumiere Project: Bayesian User Modeling for Inferring the Goals and Needs of Software Users</a></h2>
+<p class="by">Eric Horvitz · Jack Breese · David Heckerman · David Hovel · Koos Rommelse</p><p>UAI, 1998, pp. 256–265</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1996" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1996</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1007/3-540-61327-7_123" target="_blank" rel="noopener noreferrer">ELM-ART: An Intelligent Tutoring System on World Wide Web</a></h2>
+<p class="by">Peter Brusilovsky · Elmar Schwarz · Gerhard Weber</p><p>ITS, 1996, pp. 261–269</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1996" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1996</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://cdn.aaai.org/AAAI/1996/AAAI96-008.pdf" target="_blank" rel="noopener noreferrer">Syskill &amp; Webert: Identifying Interesting Web Sites</a></h2>
+<p class="by">Michael Pazzani · Jack Muramatsu · Daniel Billsus</p><p>AAAI, 1996, pp. 54–61</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1995" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1995</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1016/b978-1-55860-377-6.50048-7" target="_blank" rel="noopener noreferrer">NewsWeeder: Learning to Filter Netnews</a></h2>
+<p class="by">Ken Lang</p><p>ICML, 1995, pp. 331–339</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1994" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1994</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1145/176789.176798" target="_blank" rel="noopener noreferrer">Experience with a Learning Personal Assistant</a></h2>
+<p class="by">Mitchell, Tom M. · Caruana, Rich · Freitag, Dayne · McDermott, John · Zabowski, David</p><p>Communications of the ACM 37(7), 1994, pp. 80–91</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1994" data-state="Proceedings or journal" data-alias="GroupLens">
+<div class="stamp"><b>1994</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1145/192844.192905" target="_blank" rel="noopener noreferrer">GroupLens: an open architecture for collaborative filtering of netnews</a></h2>
+<p class="by">Paul Resnick · Neophytos Iacovou · Mitesh Suchak · Peter Bergstrom · John Riedl</p><p>CSCW, 1994, pp. 175–186</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1993" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1993</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://cdn.aaai.org/AAAI/1993/AAAI93-069.pdf" target="_blank" rel="noopener noreferrer">Learning Interface Agents</a></h2>
+<p class="by">Pattie Maes · Robyn Kozierok</p><p>AAAI, 1993, pp. 459–465</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1992" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1992</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://cdn.aaai.org/AAAI/1992/AAAI92-015.pdf" target="_blank" rel="noopener noreferrer">A Personal Learning Apprentice</a></h2>
+<p class="by">Lisa Dent · Jesus Boticario · John McDermott · Tom Mitchell · David Zabowski</p><p>AAAI, 1992, pp. 96–103</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1992" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1992</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1145/138859.138866" target="_blank" rel="noopener noreferrer">Personalized Information Delivery: An Analysis of Information Filtering Methods</a></h2>
+<p class="by">Peter W. Foltz · Susan T. Dumais</p><p>Communications of the ACM 35(12), 1992, pp. 51–60</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1992" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1992</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1145/138859.138867" target="_blank" rel="noopener noreferrer">Using collaborative filtering to weave an information tapestry</a></h2>
+<p class="by">David Goldberg · David Nichols · Brian M. Oki · Douglas Terry</p><p>Communications of the ACM 35(12), 1992, pp. 61–70</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1988" data-state="Proceedings or journal" data-alias="TAILOR">
+<div class="stamp"><b>1988</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://aclanthology.org/J88-3006/" target="_blank" rel="noopener noreferrer">Tailoring Object Descriptions to a User&#x27;s Level of Expertise</a></h2>
+<p class="by">Paris, Cecile L.</p><p>Computational Linguistics 14(3), 1988, pp. 64–78</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1979" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1979</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1207/s15516709cog0304_3" target="_blank" rel="noopener noreferrer">User Modeling via Stereotypes</a></h2>
+<p class="by">Elaine Rich</p><p>Cognitive Science 3(4), 1979, pp. 329–354</p></div></article>
+<article data-topic="Early user models and intelligent assistants" data-year="1961" data-state="Proceedings or journal" data-alias="">
+<div class="stamp"><b>1961</b><span>Proceedings or journal</span></div>
+<div class="entry"><div class="theme">Early user models and intelligent assistants</div><h2><a href="https://doi.org/10.1002/asi.5090120209" target="_blank" rel="noopener noreferrer">Selective Dissemination of New Scientific Information with the Aid of Electronic Processing Equipment</a></h2>
+<p class="by">H. P. Luhn</p><p>American Documentation 12(2), 1961, pp. 131–138</p></div></article></section>
+<footer><a href="#top">Back to filters ↑</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const clean=s=>s.normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
+const rows=[...document.querySelectorAll("article")].map(el=>({el,year:+el.dataset.year,title:el.querySelector("a").textContent,fields:{author:el.querySelector(".by").textContent.split(" · ").map(clean),all:[...el.querySelectorAll("h2,.theme,.stamp b,.stamp span,p:last-child")].map(x=>clean(x.textContent)).concat(el.querySelector(".by").textContent.split(" · ").map(clean), clean(el.dataset.alias)),title:[clean(el.querySelector("h2").textContent)]}}));
+function refresh(){
+  const terms=$("query").value.trim().split(/\s+/).map(clean);
+  let shown=0;
+  for(const {el,fields} of rows){
+    const parts=fields[$("scope").value];
+    const match=$("scope").value==="method"?(!terms.join("")||clean(el.dataset.alias)===terms.join("")):$("scope").value==="author"?parts.some(person=>terms.every(t=>person.includes(t))):terms.every(t=>parts.some(field=>field.includes(t)));
+    el.hidden=!(["topic","year","state"].every(k=>!$(k).value||el.dataset[k]===$(k).value)&&match);
+    if(!el.hidden)shown++;
+  }
+  $("total").textContent=shown+" of "+rows.length+" papers";
+  const scope=$("scope").value;
+  $("query").placeholder={all:"Title, method, author or venue",title:"Words in the title",author:"One name, e.g. Shilong Bao",method:"Full ID, e.g. TAP-PER"}[scope];
+  $("jump").hidden=!shown;
+  const active=["topic","year","state"].map(k=>$(k).value).filter(Boolean).join(" · ");
+  $("selected").textContent=active;$("selected").hidden=!active;
+  $("empty").hidden=shown!==0;
+  if(!shown)$("empty").textContent="No matches. "+(scope==="method"?"Use a complete name from Indexed method names or switch to All fields. ":scope==="author"?"Use words from one author’s name. ":"Try fewer words. ")+"You can also clear the topic, year or record type.";
+}
+function order(){
+  const mode=$("sort").value;
+  rows.sort((a,b)=>(mode==="name"?0:mode==="asc"?a.year-b.year:b.year-a.year)||a.title.localeCompare(b.title,"en"));
+  $("list").append(...rows.map(x=>x.el));
+}
+$("jump").addEventListener("click",e=>{e.preventDefault();document.querySelector("article:not([hidden]) h2 a")?.focus()});
+$("filters").addEventListener("submit",e=>e.preventDefault());
+$("filters").addEventListener("input",refresh);
+$("filters").addEventListener("change",refresh);
+$("sort").addEventListener("change",order);
+$("clear").addEventListener("click",()=>{$("filters").reset();$("sort").value="desc";order();refresh();$("query").focus()});
+order();refresh();
+</script></main></body></html>
