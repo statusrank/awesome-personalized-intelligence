@@ -18,7 +18,7 @@ An extra rating can improve a recommendation at the cost of interrupting the use
 
 ## 2005
 
-- [An MDP-Based Recommender System](https://www.jmlr.org/papers/v6/shani05a.html) · Journal of Machine Learning Research 6, 2005, pp. 1265–1295.
+- [An MDP-Based Recommender System](https://www.jmlr.org/papers/v6/shani05a.html) · Journal of Machine Learning Research 6(43), 2005, pp. 1265–1295.
 - [Regret-based Utility Elicitation in Constraint-based Decision Problems](https://ijcai.org/proceedings/2005/19) · IJCAI, 2005, pp. 929–933.
 
 ## 2006

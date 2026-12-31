@@ -24,7 +24,7 @@ A model may choose a tool for a user or simulate the user. Distinguish whose act
 ## 2026
 
 - [APeB: Benchmarking Personalization Ability of Large Language Model Agents](https://aclanthology.org/2026.findings-emnlp.315/) · Findings of EMNLP, 2026, pp. 6647–6678.
-- [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://neurips.cc/virtual/2026/loc/atlanta/poster/138895) · NeurIPS poster, 2026.
+- [JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces](https://neurips.cc/virtual/2026/loc/atlanta/poster/138895) · NeurIPS Evaluations and Datasets Track poster, 2026.
 - [Me-Agent: A Personalized Mobile Agent with Two-Level User Habit Learning for Enhanced Interaction](https://aclanthology.org/2026.findings-acl.1211/) · Findings of ACL, 2026, pp. 24206–24222.
 - [Mem2ActBench: A Benchmark for Evaluating Long-Term Memory Utilization in Task-Oriented Autonomous Agents](https://aclanthology.org/2026.acl-long.370/) · ACL, 2026, pp. 8173–8190.
 - [PersonaAgent: Bridging Memory and Action for Personalized LLM Agents](https://aclanthology.org/2026.findings-acl.1315/) · Findings of ACL, 2026, pp. 26421–26439.

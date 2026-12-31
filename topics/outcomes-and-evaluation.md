@@ -46,7 +46,7 @@ A click, a helpful explanation and a successful delegated task provide different
 ## 2023
 
 - [A Critical Study on Data Leakage in Recommender System Offline Evaluation](https://doi.org/10.1145/3569930) · ACM Transactions on Information Systems 41(3), 2023, pp. 1–27.
-- [Co-Writing with Opinionated Language Models Affects Users' Views](https://doi.org/10.1145/3544548.3581196) · CHI, 2023, pp. 1–22.
+- [Co-Writing with Opinionated Language Models Affects Users' Views](https://doi.org/10.1145/3544548.3581196) · CHI, 2023, pp. 1–15.
 - [Tailoring Recommendation Algorithms to Ideal Preferences Makes Users Better Off](https://doi.org/10.1038/s41598-023-34192-x) · Scientific Reports 13(1), 2023, article 9325.
 
 ## 2026

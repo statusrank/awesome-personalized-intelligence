@@ -15,7 +15,7 @@ A preference for a particular result leaves open whether the assistant should ac
 ## 2025
 
 - [Learning to Ask: When LLM Agents Meet Unclear Instruction](https://aclanthology.org/2025.emnlp-main.1104/) · EMNLP, 2025, pp. 21773–21784.
-- [Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance](https://proceedings.iclr.cc/paper_files/paper/2025/hash/75c37811e830bf029584b1c6fac17726-Abstract-Conference.html) · ICLR, 2025.
+- [Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance](https://proceedings.iclr.cc/paper_files/paper/2025/hash/75c37811e830bf029584b1c6fac17726-Abstract-Conference.html) · ICLR, 2025, pp. 47431–47457.
 
 ## 2026
 
@@ -23,8 +23,8 @@ A preference for a particular result leaves open whether the assistant should ac
 - [AgentSCOPE: Evaluating Contextual Privacy Across Agentic Workflows](https://arxiv.org/abs/2603.04902) · arXiv preprint, 2026.
 - [Ask Now, Use Later: Benchmarking the Proactivity Gap in Long-Lived LLM Agents](https://aclanthology.org/2026.emnlp-main.1505/) · EMNLP, 2026, pp. 34367–34403.
 - [BenchPreS: A Benchmark for Context-Aware Personalized Preference Selectivity of Persistent-Memory LLMs](https://aclanthology.org/2026.emnlp-main.1040/) · EMNLP, 2026, pp. 23894–23908.
-- [Beyond Finding Facts: DISCOBench for Evaluating Clarification in Deep Search](https://arxiv.org/abs/2606.27669) · arXiv preprint, 2026.
-- [Comparing Human Oversight Strategies for Computer-Use Agents](https://arxiv.org/abs/2604.04918) · arXiv preprint, 2026.
+- [Beyond Finding Facts: DISCOBench for Evaluating Clarification in Deep Search](https://arxiv.org/abs/2606.27669v3) · arXiv preprint, 2026 (authors report acceptance at ICLR 2027).
+- [Comparing Human Oversight Strategies for Computer-Use Agents](https://arxiv.org/abs/2604.04918v3) · arXiv preprint, 2026 (authors report acceptance at CHI 2027).
 - [What to Delegate, What to Preserve: Human Preferences for Agentic AI Across Everyday Life and Work](https://arxiv.org/abs/2611.09730) · arXiv preprint, 2026.
 - [When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification](https://aclanthology.org/2026.findings-acl.845/) · Findings of ACL, 2026, pp. 17120–17140.
 - [Who Are We Recommending To? Recommender Systems in the Agentic Web](https://doi.org/10.1145/3773078.3831785) · RecSys, 2026, pp. 856–860.

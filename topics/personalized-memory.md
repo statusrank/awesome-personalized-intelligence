@@ -21,8 +21,8 @@ A dated record preserves an earlier plan. An updated summary helps an assistant 
 ## 2025
 
 - [A-Mem: Agentic Memory for LLM Agents](https://doi.org/10.52202/085713-0593) · NeurIPS, 2025, pp. 20004–20031.
-- [Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale](https://openreview.net/pdf?id=6ox8XZGOqP) · COLM, 2025.
-- [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html) · ICLR, 2025.
+- [Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale](https://proceedings.colm.cc/paper_files/paper/2025/hash/b111aa30ab71255946b19b6bd4e68939-Abstract-Conference.html) · COLM, 2025, pp. 7687–7714.
+- [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://proceedings.iclr.cc/paper_files/paper/2025/hash/d813d324dbf0598bbdc9c8e79740ed01-Abstract-Conference.html) · ICLR, 2025, pp. 86809–86836.
 - [Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory](https://doi.org/10.3233/FAIA251160) · ECAI, 2025, pp. 2993–3000.
 - [Memory OS of AI Agent](https://aclanthology.org/2025.emnlp-main.1318/) · EMNLP, 2025, pp. 25961–25970.
 - [PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic Memory](https://arxiv.org/abs/2512.06688) · arXiv preprint, 2025.
@@ -35,7 +35,7 @@ A dated record preserves an earlier plan. An updated summary helps an assistant 
 - [EverMemOS: A Self-Organizing Memory Operating System for Structured Long-Horizon Reasoning](https://aclanthology.org/2026.acl-long.2125/) · ACL, 2026, pp. 45836–45853.
 - [From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents](https://aclanthology.org/2026.findings-acl.1337/) · Findings of ACL, 2026, pp. 26814–26841.
 - [HyperTrace: Hypothesis-Based Preference Tracing for Online LLM Personalization](https://aclanthology.org/2026.findings-emnlp.1038/) · Findings of EMNLP, 2026, pp. 21936–21951.
-- [LightMem: Lightweight and Efficient Memory-Augmented Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05b72653ec5b473732129829ae04195-Abstract-Conference.html) · ICLR, 2026.
+- [LightMem: Lightweight and Efficient Memory-Augmented Generation](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a05b72653ec5b473732129829ae04195-Abstract-Conference.html) · ICLR, 2026, pp. 98706–98729.
 - [MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization](https://aclanthology.org/2026.findings-emnlp.1804/) · Findings of EMNLP, 2026, pp. 38554–38575.
 - [OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents](https://aclanthology.org/2026.emnlp-main.1168/) · EMNLP, 2026, pp. 26770–26827.
 - [PersistBench: When Should Long-Term Memories Be Forgotten by LLMs?](https://proceedings.mlr.press/v306/pulipaka26a.html) · ICML, 2026, pp. 100051–100126.

@@ -16,7 +16,7 @@ Preserving the identity of a pictured subject and predicting the visual preferen
 ## 2025
 
 - [DreamBench++: A Human-Aligned Benchmark for Personalized Image Generation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/71ad539a57b1fd49b19e5c80070cb8b9-Abstract-Conference.html) · ICLR, 2025, pp. 46010–46032.
-- [ImageGem: In-the-wild Generative Image Interaction Dataset for Generative Model Personalization](https://openaccess.thecvf.com/content/ICCV2025/papers/Guo_ImageGem_In-the-wild_Generative_Image_Interaction_Dataset_for_Generative_Model_Personalization_ICCV_2025_paper.pdf) · ICCV, 2025, pp. 19577–19586.
+- [ImageGem: In-the-wild Generative Image Interaction Dataset for Generative Model Personalization](https://mlanthology.org/iccv/2025/guo2025iccv-imagegem/) · ICCV, 2025, pp. 19577–19586.
 - [LaMP-Cap: Personalized Figure Caption Generation With Multimodal Figure Profiles](https://aclanthology.org/2025.findings-emnlp.521/) · Findings of EMNLP, 2025, pp. 9818–9832.
 - [Personalized Image Generation with Large Multimodal Models](https://doi.org/10.1145/3696410.3714843) · WWW, 2025, pp. 264–274.
 

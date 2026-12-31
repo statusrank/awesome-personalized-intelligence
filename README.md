@@ -161,6 +161,6 @@ For offline search, [download the repository](https://github.com/statusrank/awes
 
 We include studies that explain how systems infer individual preferences or use them to adapt assistance. We also include work on the interpretation of user feedback. The collection lists 10 related surveys and 10 papers on ranking foundations separately from the application categories.
 
-We prefer published versions and list a conference paper and its journal extension separately when they cover distinct contributions. The index includes 211 conference or journal records and 24 preprints. One accepted paper links to its preprint. One entry refers to a conference poster.
+We prefer published versions and list a conference paper and its journal extension separately when they cover distinct contributions. The index includes 211 conference or journal records and 24 preprints. Two records link to conference posters. Author-reported acceptances without an available proceedings entry retain the year of the cited preprint.
 
 [Suggest a correction or a paper](CONTRIBUTING.md) · [↑ Back to taxonomy](#taxonomy-of-personalization-methods)

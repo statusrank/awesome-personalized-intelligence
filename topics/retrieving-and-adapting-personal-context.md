@@ -14,7 +14,7 @@ Examples retrieved at inference time and parameters learned from prior writing b
 
 - [Drift: Decoding-time Personalized Alignments with Implicit User Preferences](https://aclanthology.org/2025.findings-emnlp.324/) · Findings of EMNLP, 2025, pp. 6107–6126.
 - [Personalized LLM Decoding via Contrasting Personal Preference](https://aclanthology.org/2025.emnlp-main.1723/) · EMNLP, 2025, pp. 33958–33978.
-- [PersonalLLM: Tailoring LLMs to Individual Preferences](https://proceedings.iclr.cc/paper_files/paper/2025/file/a730abbcd6cf4a371ca9545db5922442-Paper-Conference.pdf) · ICLR, 2025.
+- [PersonalLLM: Tailoring LLMs to Individual Preferences](https://proceedings.iclr.cc/paper_files/paper/2025/file/a730abbcd6cf4a371ca9545db5922442-Paper-Conference.pdf) · ICLR, 2025, pp. 66949–66971.
 - [Retrieval Augmented Generation with Collaborative Filtering for Personalized Text Generation](https://doi.org/10.1145/3726302.3730075) · SIGIR, 2025, pp. 1294–1304.
 
 ## 2026

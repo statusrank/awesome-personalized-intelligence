@@ -27,4 +27,4 @@ These studies clarify how ranking objectives weight pairwise errors. They supply
 ## 2026
 
 - [Closing the Approximation Gap of Partial AUC Optimization: A Tale of Two Formulations](https://doi.org/10.1109/TPAMI.2025.3637063) · IEEE Transactions on Pattern Analysis and Machine Intelligence 48(3), 2026, pp. 3482–3498.
-- [Pairwise AUC Optimization Needs Corrective Power: A Unified View](https://arxiv.org/abs/2610.21743) · NeurIPS, accepted, 2026.
+- [Pairwise AUC Optimization Needs Corrective Power: A Unified View](https://neurips.cc/virtual/2026/poster/153472) · NeurIPS poster, 2026.
