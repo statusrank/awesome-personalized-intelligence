@@ -44,5 +44,6 @@ A dated record preserves an earlier plan. An updated summary helps an assistant 
 - [T-Mem: Memory That Anticipates, Not Archives](https://aclanthology.org/2026.emnlp-main.427/) · EMNLP, 2026, pp. 9775–9793.
 - [Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions](https://aclanthology.org/2026.findings-emnlp.2378/) · Findings of EMNLP, 2026, pp. 51070–51105.
 - [When Personal Memory Has No Single Answer: Evaluating LLM Agents under Irreducible Conflict](https://arxiv.org/abs/2608.13921) · arXiv preprint, 2026.
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) · arXiv preprint, 2026.
 
 See also [how an agent uses memory, including Mem2ActBench](personalized-agents-and-tool-use.md) and [how context enters a generator](retrieving-and-adapting-personal-context.md).
